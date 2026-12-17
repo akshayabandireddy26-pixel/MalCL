@@ -200,60 +200,55 @@ def predict_dataset_sample(index: int, model: str = "family"):
 
 @app.get("/api/performance")
 def model_performance():
-    data_dir = ROOT / "data" / "processed"
     checkpoint_dir = ROOT / "models" / "checkpoints"
 
     try:
         with open(ROOT / "data" / "metadata" / "family_mapping.json") as f:
             family_mapping = json.load(f)
 
-        def evaluate(model_name, prediction_file, label_file, class_names):
-            y_true = np.load(data_dir / label_file)
-            y_pred = np.load(checkpoint_dir / prediction_file)
+        def evaluate(model_name, matrix_file, class_names):
+            matrix = np.load(checkpoint_dir / matrix_file)
 
-            if y_pred.ndim == 2:
-                y_pred = np.argmax(y_pred, axis=1)
+            if matrix.ndim != 2 or matrix.shape[0] != matrix.shape[1]:
+                raise ValueError(f"{model_name}: invalid confusion matrix")
 
-            if len(y_true) != len(y_pred):
-                raise ValueError(
-                    f"{model_name}: prediction and label counts differ"
-                )
+            if matrix.shape[0] != len(class_names):
+                raise ValueError(f"{model_name}: class count mismatch")
 
-            labels = list(range(len(class_names)))
+            matrix = matrix.astype(np.int64)
+            support = matrix.sum(axis=1)
+            predicted = matrix.sum(axis=0)
+            true_positive = np.diag(matrix)
 
-            precision, recall, f1, support = (
-                precision_recall_fscore_support(
-                    y_true,
-                    y_pred,
-                    labels=labels,
-                    average=None,
-                    zero_division=0
-                )
+            precision = np.divide(
+                true_positive, predicted,
+                out=np.zeros(len(class_names), dtype=float),
+                where=predicted != 0
+            )
+            recall = np.divide(
+                true_positive, support,
+                out=np.zeros(len(class_names), dtype=float),
+                where=support != 0
+            )
+            f1 = np.divide(
+                2 * precision * recall,
+                precision + recall,
+                out=np.zeros(len(class_names), dtype=float),
+                where=(precision + recall) != 0
             )
 
-            matrix = confusion_matrix(
-                y_true, y_pred, labels=labels
-            )
-
-            saved_matrix = np.load(
-                checkpoint_dir / (
-                    "cnn_confusion_matrix.npy"
-                    if model_name == "family"
-                    else "binary_confusion_matrix.npy"
-                )
-            )
+            total = int(matrix.sum())
+            accuracy = float(true_positive.sum() / total) if total else 0.0
 
             return {
                 "model": model_name,
-                "test_samples": int(len(y_true)),
-                "accuracy": float(accuracy_score(y_true, y_pred)),
+                "test_samples": total,
+                "accuracy": accuracy,
                 "macro_precision": float(np.mean(precision)),
                 "macro_recall": float(np.mean(recall)),
                 "macro_f1": float(np.mean(f1)),
                 "confusion_matrix": matrix.tolist(),
-                "saved_matrix_matches": bool(
-                    np.array_equal(matrix, saved_matrix)
-                ),
+                "saved_matrix_matches": None,
                 "classes": [
                     {
                         "class_id": int(i),
@@ -263,7 +258,7 @@ def model_performance():
                         "f1": float(f1[i]),
                         "support": int(support[i])
                     }
-                    for i in labels
+                    for i in range(len(class_names))
                 ]
             }
 
@@ -274,21 +269,20 @@ def model_performance():
         ]
 
         family = evaluate(
-            "family", "cnn_predictions.npy", "y_test.npy",
-            family_names
+            "family", "cnn_confusion_matrix.npy", family_names
         )
 
         binary = evaluate(
-            "binary", "binary_predictions.npy", "y_binary_test.npy",
+            "binary", "binary_confusion_matrix.npy",
             ["Class 0", "Class 1"]
         )
 
         return {
             "project": "MalCL",
-            "evaluation_source": "Saved held-out test predictions",
+            "evaluation_source": "Saved confusion matrices",
+            "binary_class_semantics": "Unverified; class IDs only",
             "family": family,
-            "binary": binary,
-            "binary_class_semantics": "Unverified; class IDs only"
+            "binary": binary
         }
 
     except Exception as exc:
