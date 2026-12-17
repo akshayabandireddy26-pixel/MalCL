@@ -1,0 +1,53 @@
+{
+  "validation_only": true,
+  "split": "80/20 stratified, random_state=42",
+  "selection_rule": "Baseline validation F1 < 0.50 and support >= 10",
+  "selected_families": [
+    10,
+    18,
+    56
+  ],
+  "augmentation_ratios": [
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "results": [
+    {
+      "experiment": "Real_only_validation",
+      "accuracy": 0.8889182058047493,
+      "balanced_accuracy": 0.888656480152035,
+      "macro_f1": 0.8875510609458427,
+      "weighted_f1": 0.8877927987971268
+    },
+    {
+      "experiment": "Selective_GAN_v3_10pct",
+      "accuracy": 0.8899736147757256,
+      "balanced_accuracy": 0.8896989010190172,
+      "macro_f1": 0.8881902861750158,
+      "weighted_f1": 0.8884356816156102
+    },
+    {
+      "experiment": "Selective_GAN_v3_25pct",
+      "accuracy": 0.890061565523307,
+      "balanced_accuracy": 0.8898019363852104,
+      "macro_f1": 0.888286821942012,
+      "weighted_f1": 0.8885250963206417
+    },
+    {
+      "experiment": "Selective_GAN_v3_50pct",
+      "accuracy": 0.8893579595426561,
+      "balanced_accuracy": 0.8890899712872805,
+      "macro_f1": 0.8876158169614488,
+      "weighted_f1": 0.8878379878096712
+    },
+    {
+      "experiment": "Selective_GAN_v3_100pct",
+      "accuracy": 0.8897097625329815,
+      "balanced_accuracy": 0.8894102163443676,
+      "macro_f1": 0.88675497481904,
+      "weighted_f1": 0.8869800974165178
+    }
+  ]
+}

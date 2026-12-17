@@ -1,0 +1,10 @@
+fastapi==0.168.1
+uvicorn==0.57.0
+python-multipart==0.0.34
+torch==2.15.0
+numpy==2.5.5
+scikit-learn==1.9.1
+joblib==1.6.0
+pefile==2024.8.26
+pypdf==7.4.0
+gdown>=5.2,<6

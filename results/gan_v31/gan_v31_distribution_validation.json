@@ -1,0 +1,1048 @@
+{
+  "7": {
+    "generated_samples_per_family": 200,
+    "total_generated_samples": 11400,
+    "mean_ks": 0.28141537999183147,
+    "median_ks": 0.014999999664723873,
+    "nonfinite_values": 0,
+    "outside_real_minmax_fraction": 0.11790254721221365,
+    "family_results": [
+      {
+        "class_id": 0,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.27935948967933655,
+        "median_ks": 0.04500000178813934,
+        "features_ks_above_0_5": 707,
+        "outside_real_minmax_fraction": 0.08437631247375052
+      },
+      {
+        "class_id": 1,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.25114238262176514,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 595,
+        "outside_real_minmax_fraction": 0.12307853842923142
+      },
+      {
+        "class_id": 2,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.41172823309898376,
+        "median_ks": 0.009999990463256836,
+        "features_ks_above_0_5": 1031,
+        "outside_real_minmax_fraction": 0.23420831583368332
+      },
+      {
+        "class_id": 3,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.20176607370376587,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 517,
+        "outside_real_minmax_fraction": 0.1257664846703066
+      },
+      {
+        "class_id": 4,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.28602269291877747,
+        "median_ks": 0.06000000238418579,
+        "features_ks_above_0_5": 670,
+        "outside_real_minmax_fraction": 0.05717345653086938
+      },
+      {
+        "class_id": 5,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.28394371271133423,
+        "median_ks": 0.07499998807907104,
+        "features_ks_above_0_5": 653,
+        "outside_real_minmax_fraction": 0.04174926501469971
+      },
+      {
+        "class_id": 6,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.27462831139564514,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 694,
+        "outside_real_minmax_fraction": 0.12003989920201596
+      },
+      {
+        "class_id": 7,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2899390757083893,
+        "median_ks": 0.10000002384185791,
+        "features_ks_above_0_5": 647,
+        "outside_real_minmax_fraction": 0.09371062578748425
+      },
+      {
+        "class_id": 8,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.3566127419471741,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 881,
+        "outside_real_minmax_fraction": 0.20297564048719025
+      },
+      {
+        "class_id": 9,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.247543066740036,
+        "median_ks": 0.02499997615814209,
+        "features_ks_above_0_5": 578,
+        "outside_real_minmax_fraction": 0.09543889122217555
+      },
+      {
+        "class_id": 10,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.25541791319847107,
+        "median_ks": 0.06000000238418579,
+        "features_ks_above_0_5": 516,
+        "outside_real_minmax_fraction": 0.08118857622847543
+      },
+      {
+        "class_id": 11,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2624170482158661,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 669,
+        "outside_real_minmax_fraction": 0.1153989920201596
+      },
+      {
+        "class_id": 12,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.4112284779548645,
+        "median_ks": 0.08499997854232788,
+        "features_ks_above_0_5": 1089,
+        "outside_real_minmax_fraction": 0.1624842503149937
+      },
+      {
+        "class_id": 13,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2865203619003296,
+        "median_ks": 0.07999999821186066,
+        "features_ks_above_0_5": 611,
+        "outside_real_minmax_fraction": 0.11619277614447711
+      },
+      {
+        "class_id": 14,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2793174982070923,
+        "median_ks": 0.004999995231628418,
+        "features_ks_above_0_5": 681,
+        "outside_real_minmax_fraction": 0.1696577068458631
+      },
+      {
+        "class_id": 15,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.32935529947280884,
+        "median_ks": 0.26499998569488525,
+        "features_ks_above_0_5": 838,
+        "outside_real_minmax_fraction": 0.15778034439311214
+      },
+      {
+        "class_id": 16,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.24346493184566498,
+        "median_ks": 0.02499999850988388,
+        "features_ks_above_0_5": 545,
+        "outside_real_minmax_fraction": 0.07263964720705586
+      },
+      {
+        "class_id": 17,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.23529818654060364,
+        "median_ks": 0.014999999664723873,
+        "features_ks_above_0_5": 523,
+        "outside_real_minmax_fraction": 0.09010079798404032
+      },
+      {
+        "class_id": 18,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.24691727757453918,
+        "median_ks": 0.04000002145767212,
+        "features_ks_above_0_5": 527,
+        "outside_real_minmax_fraction": 0.060911381772364555
+      },
+      {
+        "class_id": 19,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2746073305606842,
+        "median_ks": 0.004999999888241291,
+        "features_ks_above_0_5": 698,
+        "outside_real_minmax_fraction": 0.1196640067198656
+      },
+      {
+        "class_id": 20,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.31784966588020325,
+        "median_ks": 0.019999980926513672,
+        "features_ks_above_0_5": 824,
+        "outside_real_minmax_fraction": 0.15395002099958
+      },
+      {
+        "class_id": 21,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.29090720415115356,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 719,
+        "outside_real_minmax_fraction": 0.14745065098698026
+      },
+      {
+        "class_id": 22,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.29017430543899536,
+        "median_ks": 0.03500000014901161,
+        "features_ks_above_0_5": 708,
+        "outside_real_minmax_fraction": 0.11719865602687947
+      },
+      {
+        "class_id": 23,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.27839982509613037,
+        "median_ks": 0.019999999552965164,
+        "features_ks_above_0_5": 702,
+        "outside_real_minmax_fraction": 0.0715182696346073
+      },
+      {
+        "class_id": 24,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.21722806990146637,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 502,
+        "outside_real_minmax_fraction": 0.10131037379252415
+      },
+      {
+        "class_id": 25,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.29908230900764465,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 732,
+        "outside_real_minmax_fraction": 0.13575808483830323
+      },
+      {
+        "class_id": 26,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.28620538115501404,
+        "median_ks": 0.050000011920928955,
+        "features_ks_above_0_5": 676,
+        "outside_real_minmax_fraction": 0.10971230575388492
+      },
+      {
+        "class_id": 27,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.293036550283432,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 737,
+        "outside_real_minmax_fraction": 0.15577278454430912
+      },
+      {
+        "class_id": 28,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.36526671051979065,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 896,
+        "outside_real_minmax_fraction": 0.2015182696346073
+      },
+      {
+        "class_id": 29,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2637694478034973,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 650,
+        "outside_real_minmax_fraction": 0.15316463670726585
+      },
+      {
+        "class_id": 30,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.36350274085998535,
+        "median_ks": 0.2900000214576721,
+        "features_ks_above_0_5": 905,
+        "outside_real_minmax_fraction": 0.15018689626207476
+      },
+      {
+        "class_id": 31,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.28425031900405884,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 722,
+        "outside_real_minmax_fraction": 0.14062158756824863
+      },
+      {
+        "class_id": 32,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.21198655664920807,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 492,
+        "outside_real_minmax_fraction": 0.11191306173876522
+      },
+      {
+        "class_id": 33,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2502288818359375,
+        "median_ks": 0.019999980926513672,
+        "features_ks_above_0_5": 636,
+        "outside_real_minmax_fraction": 0.08784754304913901
+      },
+      {
+        "class_id": 34,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.3229231536388397,
+        "median_ks": 0.07999998331069946,
+        "features_ks_above_0_5": 764,
+        "outside_real_minmax_fraction": 0.09915371692566148
+      },
+      {
+        "class_id": 35,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.26263752579689026,
+        "median_ks": 0.019999980926513672,
+        "features_ks_above_0_5": 650,
+        "outside_real_minmax_fraction": 0.08461150776984461
+      },
+      {
+        "class_id": 36,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2896115481853485,
+        "median_ks": 0.014999985694885254,
+        "features_ks_above_0_5": 742,
+        "outside_real_minmax_fraction": 0.11624317513649728
+      },
+      {
+        "class_id": 37,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.280655175447464,
+        "median_ks": 0.04500000178813934,
+        "features_ks_above_0_5": 650,
+        "outside_real_minmax_fraction": 0.10367282654346913
+      },
+      {
+        "class_id": 38,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2779105603694916,
+        "median_ks": 0.08499997854232788,
+        "features_ks_above_0_5": 613,
+        "outside_real_minmax_fraction": 0.04535489290214196
+      },
+      {
+        "class_id": 39,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2866925597190857,
+        "median_ks": 0.004999999888241291,
+        "features_ks_above_0_5": 719,
+        "outside_real_minmax_fraction": 0.11960520789584209
+      },
+      {
+        "class_id": 40,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.25007349252700806,
+        "median_ks": 0.1600000262260437,
+        "features_ks_above_0_5": 436,
+        "outside_real_minmax_fraction": 0.09071188576228476
+      },
+      {
+        "class_id": 41,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.24574127793312073,
+        "median_ks": 0.009999999776482582,
+        "features_ks_above_0_5": 565,
+        "outside_real_minmax_fraction": 0.10368962620747585
+      },
+      {
+        "class_id": 42,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2694876194000244,
+        "median_ks": 0.009999990463256836,
+        "features_ks_above_0_5": 683,
+        "outside_real_minmax_fraction": 0.0888870222595548
+      },
+      {
+        "class_id": 43,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.26231834292411804,
+        "median_ks": 0.054999999701976776,
+        "features_ks_above_0_5": 573,
+        "outside_real_minmax_fraction": 0.07437421251574969
+      },
+      {
+        "class_id": 44,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.25974592566490173,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 650,
+        "outside_real_minmax_fraction": 0.17989290214195716
+      },
+      {
+        "class_id": 45,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2779231369495392,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 700,
+        "outside_real_minmax_fraction": 0.16291684166316675
+      },
+      {
+        "class_id": 46,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.24319405853748322,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 598,
+        "outside_real_minmax_fraction": 0.14326963460730785
+      },
+      {
+        "class_id": 47,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.26371270418167114,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 673,
+        "outside_real_minmax_fraction": 0.08895212095758084
+      },
+      {
+        "class_id": 48,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.27666527032852173,
+        "median_ks": 0.11000001430511475,
+        "features_ks_above_0_5": 614,
+        "outside_real_minmax_fraction": 0.05638387232255355
+      },
+      {
+        "class_id": 49,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.3090403079986572,
+        "median_ks": 0.004999999888241291,
+        "features_ks_above_0_5": 746,
+        "outside_real_minmax_fraction": 0.10628097438051239
+      },
+      {
+        "class_id": 50,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.24672406911849976,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 627,
+        "outside_real_minmax_fraction": 0.17717135657286853
+      },
+      {
+        "class_id": 51,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.26281604170799255,
+        "median_ks": 0.009999990463256836,
+        "features_ks_above_0_5": 633,
+        "outside_real_minmax_fraction": 0.1321377572448551
+      },
+      {
+        "class_id": 52,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.26818355917930603,
+        "median_ks": 0.04000002145767212,
+        "features_ks_above_0_5": 622,
+        "outside_real_minmax_fraction": 0.08759134817303654
+      },
+      {
+        "class_id": 53,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.39306384325027466,
+        "median_ks": 0.009999990463256836,
+        "features_ks_above_0_5": 1048,
+        "outside_real_minmax_fraction": 0.1807139857202856
+      },
+      {
+        "class_id": 54,
+        "real_samples": 191,
+        "generated_samples": 200,
+        "mean_ks": 0.2680774927139282,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 689,
+        "outside_real_minmax_fraction": 0.14830113397732045
+      },
+      {
+        "class_id": 55,
+        "real_samples": 190,
+        "generated_samples": 200,
+        "mean_ks": 0.2420458197593689,
+        "median_ks": 0.031578946858644485,
+        "features_ks_above_0_5": 534,
+        "outside_real_minmax_fraction": 0.0920747585048299
+      },
+      {
+        "class_id": 56,
+        "real_samples": 189,
+        "generated_samples": 200,
+        "mean_ks": 0.26231521368026733,
+        "median_ks": 0.0476190447807312,
+        "features_ks_above_0_5": 595,
+        "outside_real_minmax_fraction": 0.07599538009239815
+      }
+    ]
+  },
+  "10": {
+    "generated_samples_per_family": 200,
+    "total_generated_samples": 11400,
+    "mean_ks": 0.2738745379395328,
+    "median_ks": 0.014999999664723873,
+    "nonfinite_values": 0,
+    "outside_real_minmax_fraction": 0.11750274468194846,
+    "family_results": [
+      {
+        "class_id": 0,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.28281185030937195,
+        "median_ks": 0.04500000178813934,
+        "features_ks_above_0_5": 717,
+        "outside_real_minmax_fraction": 0.08206635867282655
+      },
+      {
+        "class_id": 1,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2502288818359375,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 603,
+        "outside_real_minmax_fraction": 0.1293112137757245
+      },
+      {
+        "class_id": 2,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.3796598017215729,
+        "median_ks": 0.004999999888241291,
+        "features_ks_above_0_5": 995,
+        "outside_real_minmax_fraction": 0.16030659386812263
+      },
+      {
+        "class_id": 3,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2123960703611374,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 564,
+        "outside_real_minmax_fraction": 0.12685216295674087
+      },
+      {
+        "class_id": 4,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2609659731388092,
+        "median_ks": 0.054999999701976776,
+        "features_ks_above_0_5": 579,
+        "outside_real_minmax_fraction": 0.06388912221755565
+      },
+      {
+        "class_id": 5,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2417219579219818,
+        "median_ks": 0.0700000524520874,
+        "features_ks_above_0_5": 476,
+        "outside_real_minmax_fraction": 0.048145737085258294
+      },
+      {
+        "class_id": 6,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.27336204051971436,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 685,
+        "outside_real_minmax_fraction": 0.11761234775304494
+      },
+      {
+        "class_id": 7,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.27138805389404297,
+        "median_ks": 0.10499999672174454,
+        "features_ks_above_0_5": 568,
+        "outside_real_minmax_fraction": 0.10242545149097018
+      },
+      {
+        "class_id": 8,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.35701385140419006,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 891,
+        "outside_real_minmax_fraction": 0.22477740445191097
+      },
+      {
+        "class_id": 9,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.233200341463089,
+        "median_ks": 0.019999999552965164,
+        "features_ks_above_0_5": 530,
+        "outside_real_minmax_fraction": 0.07732045359092818
+      },
+      {
+        "class_id": 10,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.26607516407966614,
+        "median_ks": 0.06000000238418579,
+        "features_ks_above_0_5": 606,
+        "outside_real_minmax_fraction": 0.07626627467450652
+      },
+      {
+        "class_id": 11,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.24869593977928162,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 623,
+        "outside_real_minmax_fraction": 0.10559428811423771
+      },
+      {
+        "class_id": 12,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.4121650457382202,
+        "median_ks": 0.06000000238418579,
+        "features_ks_above_0_5": 1082,
+        "outside_real_minmax_fraction": 0.20290634187316253
+      },
+      {
+        "class_id": 13,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.28818562626838684,
+        "median_ks": 0.07999999821186066,
+        "features_ks_above_0_5": 650,
+        "outside_real_minmax_fraction": 0.11418521629567409
+      },
+      {
+        "class_id": 14,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.29454219341278076,
+        "median_ks": 0.004999995231628418,
+        "features_ks_above_0_5": 743,
+        "outside_real_minmax_fraction": 0.16765854682906342
+      },
+      {
+        "class_id": 15,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.26924610137939453,
+        "median_ks": 0.16500000655651093,
+        "features_ks_above_0_5": 540,
+        "outside_real_minmax_fraction": 0.19264804703905922
+      },
+      {
+        "class_id": 16,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2529735565185547,
+        "median_ks": 0.02500000037252903,
+        "features_ks_above_0_5": 566,
+        "outside_real_minmax_fraction": 0.0791390172196556
+      },
+      {
+        "class_id": 17,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.23954640328884125,
+        "median_ks": 0.014999999664723873,
+        "features_ks_above_0_5": 511,
+        "outside_real_minmax_fraction": 0.10325283494330113
+      },
+      {
+        "class_id": 18,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2412053793668747,
+        "median_ks": 0.02500000037252903,
+        "features_ks_above_0_5": 547,
+        "outside_real_minmax_fraction": 0.05377782444351113
+      },
+      {
+        "class_id": 19,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2696787118911743,
+        "median_ks": 0.004999999888241291,
+        "features_ks_above_0_5": 670,
+        "outside_real_minmax_fraction": 0.12386602267954641
+      },
+      {
+        "class_id": 20,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.30367913842201233,
+        "median_ks": 0.014999985694885254,
+        "features_ks_above_0_5": 795,
+        "outside_real_minmax_fraction": 0.13038009239815204
+      },
+      {
+        "class_id": 21,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.28567829728126526,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 706,
+        "outside_real_minmax_fraction": 0.1386245275094498
+      },
+      {
+        "class_id": 22,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2847563922405243,
+        "median_ks": 0.0350000262260437,
+        "features_ks_above_0_5": 667,
+        "outside_real_minmax_fraction": 0.12315623687526249
+      },
+      {
+        "class_id": 23,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2747647762298584,
+        "median_ks": 0.020000040531158447,
+        "features_ks_above_0_5": 655,
+        "outside_real_minmax_fraction": 0.10122637547249055
+      },
+      {
+        "class_id": 24,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.21955901384353638,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 501,
+        "outside_real_minmax_fraction": 0.10529189416211676
+      },
+      {
+        "class_id": 25,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.29456111788749695,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 727,
+        "outside_real_minmax_fraction": 0.1440445191096178
+      },
+      {
+        "class_id": 26,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.25799456238746643,
+        "median_ks": 0.04500001668930054,
+        "features_ks_above_0_5": 554,
+        "outside_real_minmax_fraction": 0.08629567408651827
+      },
+      {
+        "class_id": 27,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2849726974964142,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 717,
+        "outside_real_minmax_fraction": 0.15702435951280974
+      },
+      {
+        "class_id": 28,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.3393511176109314,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 855,
+        "outside_real_minmax_fraction": 0.14911591768164636
+      },
+      {
+        "class_id": 29,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.25796931982040405,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 625,
+        "outside_real_minmax_fraction": 0.1416862662746745
+      },
+      {
+        "class_id": 30,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.29309743642807007,
+        "median_ks": 0.1499999761581421,
+        "features_ks_above_0_5": 575,
+        "outside_real_minmax_fraction": 0.11917681646367073
+      },
+      {
+        "class_id": 31,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.27098700404167175,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 675,
+        "outside_real_minmax_fraction": 0.12601007979840403
+      },
+      {
+        "class_id": 32,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.20353423058986664,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 464,
+        "outside_real_minmax_fraction": 0.11538429231415372
+      },
+      {
+        "class_id": 33,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.24808064103126526,
+        "median_ks": 0.02499999850988388,
+        "features_ks_above_0_5": 625,
+        "outside_real_minmax_fraction": 0.09180596388072239
+      },
+      {
+        "class_id": 34,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.3260730803012848,
+        "median_ks": 0.08500000089406967,
+        "features_ks_above_0_5": 763,
+        "outside_real_minmax_fraction": 0.10125787484250315
+      },
+      {
+        "class_id": 35,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.26527300477027893,
+        "median_ks": 0.02499997615814209,
+        "features_ks_above_0_5": 641,
+        "outside_real_minmax_fraction": 0.09082108357832844
+      },
+      {
+        "class_id": 36,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.28188368678092957,
+        "median_ks": 0.014999985694885254,
+        "features_ks_above_0_5": 720,
+        "outside_real_minmax_fraction": 0.11332843343133138
+      },
+      {
+        "class_id": 37,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.270516574382782,
+        "median_ks": 0.04500000178813934,
+        "features_ks_above_0_5": 616,
+        "outside_real_minmax_fraction": 0.10710415791684166
+      },
+      {
+        "class_id": 38,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2993406355381012,
+        "median_ks": 0.125,
+        "features_ks_above_0_5": 666,
+        "outside_real_minmax_fraction": 0.07295464090718186
+      },
+      {
+        "class_id": 39,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2798719108104706,
+        "median_ks": 0.004999999888241291,
+        "features_ks_above_0_5": 712,
+        "outside_real_minmax_fraction": 0.10711885762284755
+      },
+      {
+        "class_id": 40,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.26326751708984375,
+        "median_ks": 0.1600000113248825,
+        "features_ks_above_0_5": 534,
+        "outside_real_minmax_fraction": 0.1043385132297354
+      },
+      {
+        "class_id": 41,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.24395841360092163,
+        "median_ks": 0.009999999776482582,
+        "features_ks_above_0_5": 563,
+        "outside_real_minmax_fraction": 0.10359932801343973
+      },
+      {
+        "class_id": 42,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2713901996612549,
+        "median_ks": 0.009999990463256836,
+        "features_ks_above_0_5": 700,
+        "outside_real_minmax_fraction": 0.08126207475850483
+      },
+      {
+        "class_id": 43,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.25835365056991577,
+        "median_ks": 0.05500000715255737,
+        "features_ks_above_0_5": 558,
+        "outside_real_minmax_fraction": 0.07486560268794624
+      },
+      {
+        "class_id": 44,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.25167155265808105,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 625,
+        "outside_real_minmax_fraction": 0.14864132717345654
+      },
+      {
+        "class_id": 45,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2709659934043884,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 648,
+        "outside_real_minmax_fraction": 0.1291642167156657
+      },
+      {
+        "class_id": 46,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2412746697664261,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 603,
+        "outside_real_minmax_fraction": 0.1282780344393112
+      },
+      {
+        "class_id": 47,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2600252032279968,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 662,
+        "outside_real_minmax_fraction": 0.09330113397732046
+      },
+      {
+        "class_id": 48,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.26419779658317566,
+        "median_ks": 0.10500001907348633,
+        "features_ks_above_0_5": 539,
+        "outside_real_minmax_fraction": 0.07084838303233935
+      },
+      {
+        "class_id": 49,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.31206217408180237,
+        "median_ks": 0.004999999888241291,
+        "features_ks_above_0_5": 775,
+        "outside_real_minmax_fraction": 0.12032759344813104
+      },
+      {
+        "class_id": 50,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.24613189697265625,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 628,
+        "outside_real_minmax_fraction": 0.18283284334313313
+      },
+      {
+        "class_id": 51,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.27434268593788147,
+        "median_ks": 0.014999999664723873,
+        "features_ks_above_0_5": 668,
+        "outside_real_minmax_fraction": 0.15536329273414531
+      },
+      {
+        "class_id": 52,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.2598109841346741,
+        "median_ks": 0.04000000283122063,
+        "features_ks_above_0_5": 575,
+        "outside_real_minmax_fraction": 0.08165686686266274
+      },
+      {
+        "class_id": 53,
+        "real_samples": 200,
+        "generated_samples": 200,
+        "mean_ks": 0.35223016142845154,
+        "median_ks": 0.009999990463256836,
+        "features_ks_above_0_5": 941,
+        "outside_real_minmax_fraction": 0.19903191936161277
+      },
+      {
+        "class_id": 54,
+        "real_samples": 191,
+        "generated_samples": 200,
+        "mean_ks": 0.264383465051651,
+        "median_ks": 0.0,
+        "features_ks_above_0_5": 671,
+        "outside_real_minmax_fraction": 0.15913481730365392
+      },
+      {
+        "class_id": 55,
+        "real_samples": 190,
+        "generated_samples": 200,
+        "mean_ks": 0.2208642065525055,
+        "median_ks": 0.031578946858644485,
+        "features_ks_above_0_5": 448,
+        "outside_real_minmax_fraction": 0.1078097438051239
+      },
+      {
+        "class_id": 56,
+        "real_samples": 189,
+        "generated_samples": 200,
+        "mean_ks": 0.2689104974269867,
+        "median_ks": 0.0476190485060215,
+        "features_ks_above_0_5": 624,
+        "outside_real_minmax_fraction": 0.08339143217135657
+      }
+    ]
+  }
+}

@@ -1,0 +1,1518 @@
+{
+  "evaluation": "GAN v2 vs GAN v3 generated-feature distribution",
+  "device": "mps",
+  "test_dataset_shape": [
+    8443,
+    2381
+  ],
+  "test_family_count": 57,
+  "samples_per_family_max": 100,
+  "gan_v2_checkpoint_epoch": 20,
+  "gan_v3_checkpoint_epoch": 10,
+  "aggregate": {
+    "GAN_v2": {
+      "evaluated_families": 57,
+      "mean_feature_mean_difference": 4.652383183178149,
+      "mean_feature_std_difference": 44.18222287911595,
+      "mean_generated_scaled_near_zero_fraction": 7.368273687157835e-08,
+      "all_generated_finite": true
+    },
+    "GAN_v3": {
+      "evaluated_families": 57,
+      "mean_feature_mean_difference": 4.69257121232518,
+      "mean_feature_std_difference": 44.19147056445741,
+      "mean_generated_scaled_near_zero_fraction": 0.04409231113623342,
+      "all_generated_finite": true
+    }
+  },
+  "family_results": {
+    "0": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.05507274717092514,
+        "generated_mean": 0.04211246594786644,
+        "mean_absolute_mean_difference": 0.19488973915576935,
+        "real_std": 0.4956107437610626,
+        "generated_std": 0.7721632719039917,
+        "mean_absolute_std_difference": 0.3904899060726166,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.05507274717092514,
+        "generated_mean": 0.05148689076304436,
+        "mean_absolute_mean_difference": 0.07371137291193008,
+        "real_std": 0.4956107437610626,
+        "generated_std": 0.5445271134376526,
+        "mean_absolute_std_difference": 0.05783618241548538,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.16800083998320034
+    },
+    "1": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.017940055578947067,
+        "generated_mean": 0.036034222692251205,
+        "mean_absolute_mean_difference": 0.38856127858161926,
+        "real_std": 0.7730688452720642,
+        "generated_std": 0.6073785424232483,
+        "mean_absolute_std_difference": 0.19255945086479187,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.017940055578947067,
+        "generated_mean": 0.047752898186445236,
+        "mean_absolute_mean_difference": 0.40492886304855347,
+        "real_std": 0.7730688452720642,
+        "generated_std": 0.6384403109550476,
+        "mean_absolute_std_difference": 0.0733119398355484,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.17909281814363712
+    },
+    "2": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.024375738576054573,
+        "generated_mean": -0.0216184351593256,
+        "mean_absolute_mean_difference": 0.5044546723365784,
+        "real_std": 0.7301890850067139,
+        "generated_std": 0.8620285987854004,
+        "mean_absolute_std_difference": 0.28315481543540955,
+        "real_scaled_near_zero_fraction": 0.044090718185636285,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.024375738576054573,
+        "generated_mean": -0.034783490002155304,
+        "mean_absolute_mean_difference": 0.4843129515647888,
+        "real_std": 0.7301890850067139,
+        "generated_std": 0.8527225255966187,
+        "mean_absolute_std_difference": 0.2829225957393646,
+        "real_scaled_near_zero_fraction": 0.044090718185636285,
+        "generated_scaled_near_zero_fraction": 0.04398152036959261,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.3099370012599748
+    },
+    "3": {
+      "test_samples": 32,
+      "gan_v2": {
+        "real_mean": -0.057753581553697586,
+        "generated_mean": 0.02161267213523388,
+        "mean_absolute_mean_difference": 0.20956635475158691,
+        "real_std": 0.5676867365837097,
+        "generated_std": 0.5011378526687622,
+        "mean_absolute_std_difference": 0.1830299198627472,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.057753581553697586,
+        "generated_mean": 0.01921543851494789,
+        "mean_absolute_mean_difference": 0.1487104594707489,
+        "real_std": 0.5676867365837097,
+        "generated_std": 0.4702664315700531,
+        "mean_absolute_std_difference": 0.12451129406690598,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.16783914321713567
+    },
+    "4": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.017688484862446785,
+        "generated_mean": 0.011767583899199963,
+        "mean_absolute_mean_difference": 0.5563853979110718,
+        "real_std": 1.9003974199295044,
+        "generated_std": 0.8494911193847656,
+        "mean_absolute_std_difference": 0.6912275552749634,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.017688484862446785,
+        "generated_mean": -0.020676005631685257,
+        "mean_absolute_mean_difference": 0.5576235055923462,
+        "real_std": 1.9003974199295044,
+        "generated_std": 0.8693860173225403,
+        "mean_absolute_std_difference": 0.7117139101028442,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.04407391852162957,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.16497690046199076
+    },
+    "5": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.025939572602510452,
+        "generated_mean": -0.02271527424454689,
+        "mean_absolute_mean_difference": 0.26226210594177246,
+        "real_std": 1.4071154594421387,
+        "generated_std": 0.9541816711425781,
+        "mean_absolute_std_difference": 0.6106193661689758,
+        "real_scaled_near_zero_fraction": 0.044044519109617805,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.025939572602510452,
+        "generated_mean": -0.00011643629113677889,
+        "mean_absolute_mean_difference": 0.28076931834220886,
+        "real_std": 1.4071154594421387,
+        "generated_std": 0.9289824366569519,
+        "mean_absolute_std_difference": 0.7312522530555725,
+        "real_scaled_near_zero_fraction": 0.044044519109617805,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.20181436371272574
+    },
+    "6": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.011774450540542603,
+        "generated_mean": -0.012952100485563278,
+        "mean_absolute_mean_difference": 0.5521932244300842,
+        "real_std": 2.215529203414917,
+        "generated_std": 0.7936553359031677,
+        "mean_absolute_std_difference": 0.4014866352081299,
+        "real_scaled_near_zero_fraction": 0.043817723645527086,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.011774450540542603,
+        "generated_mean": -0.0052693127654492855,
+        "mean_absolute_mean_difference": 0.49441367387771606,
+        "real_std": 2.215529203414917,
+        "generated_std": 0.7642738819122314,
+        "mean_absolute_std_difference": 0.37886109948158264,
+        "real_scaled_near_zero_fraction": 0.043817723645527086,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.16126837463250734
+    },
+    "7": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.013496425934135914,
+        "generated_mean": 0.014436456374824047,
+        "mean_absolute_mean_difference": 0.2836245894432068,
+        "real_std": 1.2563437223434448,
+        "generated_std": 0.9341596961021423,
+        "mean_absolute_std_difference": 0.6097942590713501,
+        "real_scaled_near_zero_fraction": 0.044086518269634604,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.013496425934135914,
+        "generated_mean": -0.015035884454846382,
+        "mean_absolute_mean_difference": 0.421751469373703,
+        "real_std": 1.2563437223434448,
+        "generated_std": 1.0819883346557617,
+        "mean_absolute_std_difference": 0.60651034116745,
+        "real_scaled_near_zero_fraction": 0.044086518269634604,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.2442377152456951
+    },
+    "8": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.09851998090744019,
+        "generated_mean": -0.03940147906541824,
+        "mean_absolute_mean_difference": 0.3056456744670868,
+        "real_std": 0.6987121105194092,
+        "generated_std": 0.8527129292488098,
+        "mean_absolute_std_difference": 0.17735126614570618,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.09851998090744019,
+        "generated_mean": -0.04640111327171326,
+        "mean_absolute_mean_difference": 0.2918176054954529,
+        "real_std": 0.6987121105194092,
+        "generated_std": 0.9012295603752136,
+        "mean_absolute_std_difference": 0.1470135748386383,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.23734565308693825
+    },
+    "9": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.02016521990299225,
+        "generated_mean": 0.029969168826937675,
+        "mean_absolute_mean_difference": 0.2697789669036865,
+        "real_std": 2.1049375534057617,
+        "generated_std": 0.6784398555755615,
+        "mean_absolute_std_difference": 0.5963424444198608,
+        "real_scaled_near_zero_fraction": 0.04407811843763125,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.02016521990299225,
+        "generated_mean": 0.013151878491044044,
+        "mean_absolute_mean_difference": 0.28268006443977356,
+        "real_std": 2.1049375534057617,
+        "generated_std": 1.2424246072769165,
+        "mean_absolute_std_difference": 0.6991556882858276,
+        "real_scaled_near_zero_fraction": 0.04407811843763125,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.17292734145317093
+    },
+    "10": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.04226570576429367,
+        "generated_mean": 0.03659511357545853,
+        "mean_absolute_mean_difference": 0.18184323608875275,
+        "real_std": 1.079275131225586,
+        "generated_std": 0.8517541885375977,
+        "mean_absolute_std_difference": 0.5544794797897339,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.04226570576429367,
+        "generated_mean": 0.06182298809289932,
+        "mean_absolute_mean_difference": 0.21260033547878265,
+        "real_std": 1.079275131225586,
+        "generated_std": 0.9711359143257141,
+        "mean_absolute_std_difference": 0.43257996439933777,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044094918101637966,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.18081058378832424
+    },
+    "11": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.012315133586525917,
+        "generated_mean": -0.001891370746307075,
+        "mean_absolute_mean_difference": 0.17590568959712982,
+        "real_std": 1.1383638381958008,
+        "generated_std": 0.573342502117157,
+        "mean_absolute_std_difference": 0.2987898886203766,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.012315133586525917,
+        "generated_mean": -0.003945642150938511,
+        "mean_absolute_mean_difference": 0.1427210122346878,
+        "real_std": 1.1383638381958008,
+        "generated_std": 0.7306921482086182,
+        "mean_absolute_std_difference": 0.17818279564380646,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.18842923141537168
+    },
+    "12": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.0007722012232989073,
+        "generated_mean": -0.003420105669647455,
+        "mean_absolute_mean_difference": 0.22915007174015045,
+        "real_std": 1.1867320537567139,
+        "generated_std": 1.252192735671997,
+        "mean_absolute_std_difference": 0.2714979350566864,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.0007722012232989073,
+        "generated_mean": -0.023971984162926674,
+        "mean_absolute_mean_difference": 0.3122425377368927,
+        "real_std": 1.1867320537567139,
+        "generated_std": 1.3825591802597046,
+        "mean_absolute_std_difference": 0.38953953981399536,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.04394372112557749,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.35447291054178914
+    },
+    "13": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.015335279516875744,
+        "generated_mean": 0.0007984320400282741,
+        "mean_absolute_mean_difference": 0.2745237350463867,
+        "real_std": 1.562009572982788,
+        "generated_std": 0.8421916961669922,
+        "mean_absolute_std_difference": 0.6345732808113098,
+        "real_scaled_near_zero_fraction": 0.044090718185636285,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.015335279516875744,
+        "generated_mean": -0.01412917859852314,
+        "mean_absolute_mean_difference": 0.39462894201278687,
+        "real_std": 1.562009572982788,
+        "generated_std": 1.1697521209716797,
+        "mean_absolute_std_difference": 0.8173668384552002,
+        "real_scaled_near_zero_fraction": 0.044090718185636285,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.2338765224695506
+    },
+    "14": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.023879868909716606,
+        "generated_mean": -0.024262968450784683,
+        "mean_absolute_mean_difference": 0.19551439583301544,
+        "real_std": 1.097456932067871,
+        "generated_std": 0.507585883140564,
+        "mean_absolute_std_difference": 0.4363490343093872,
+        "real_scaled_near_zero_fraction": 0.044094918101637966,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.023879868909716606,
+        "generated_mean": 0.007100262213498354,
+        "mean_absolute_mean_difference": 0.23101390898227692,
+        "real_std": 1.097456932067871,
+        "generated_std": 0.7625685334205627,
+        "mean_absolute_std_difference": 0.43165701627731323,
+        "real_scaled_near_zero_fraction": 0.044094918101637966,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.19886602267954642
+    },
+    "15": {
+      "test_samples": 42,
+      "gan_v2": {
+        "real_mean": 0.020686747506260872,
+        "generated_mean": 0.007849210873246193,
+        "mean_absolute_mean_difference": 0.2279762327671051,
+        "real_std": 1.1066045761108398,
+        "generated_std": 1.0054413080215454,
+        "mean_absolute_std_difference": 0.2948158383369446,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.020686747506260872,
+        "generated_mean": -0.02374269813299179,
+        "mean_absolute_mean_difference": 0.4412356913089752,
+        "real_std": 1.1066045761108398,
+        "generated_std": 1.2524428367614746,
+        "mean_absolute_std_difference": 0.41036492586135864,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.04408911821763565,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.3022839543209136
+    },
+    "16": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.0601373016834259,
+        "generated_mean": 0.0017059869132936,
+        "mean_absolute_mean_difference": 0.2794053554534912,
+        "real_std": 0.9235468506813049,
+        "generated_std": 0.7468516230583191,
+        "mean_absolute_std_difference": 0.4563000500202179,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.0601373016834259,
+        "generated_mean": -0.03420276939868927,
+        "mean_absolute_mean_difference": 0.244516983628273,
+        "real_std": 0.9235468506813049,
+        "generated_std": 1.1368886232376099,
+        "mean_absolute_std_difference": 0.3142687678337097,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.1671902561948761
+    },
+    "17": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.024149691686034203,
+        "generated_mean": -0.00029258718132041395,
+        "mean_absolute_mean_difference": 0.27019283175468445,
+        "real_std": 0.6689095497131348,
+        "generated_std": 0.6478583216667175,
+        "mean_absolute_std_difference": 0.31595051288604736,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.024149691686034203,
+        "generated_mean": 0.06976331770420074,
+        "mean_absolute_mean_difference": 0.24283190071582794,
+        "real_std": 0.6689095497131348,
+        "generated_std": 0.8250277638435364,
+        "mean_absolute_std_difference": 0.1578003168106079,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044094918101637966,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.16596808063838722
+    },
+    "18": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.0232881847769022,
+        "generated_mean": 0.0006073874537833035,
+        "mean_absolute_mean_difference": 0.24542377889156342,
+        "real_std": 1.2157151699066162,
+        "generated_std": 0.7497780919075012,
+        "mean_absolute_std_difference": 0.5215854644775391,
+        "real_scaled_near_zero_fraction": 0.044086518269634604,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.0232881847769022,
+        "generated_mean": 0.023060059174895287,
+        "mean_absolute_mean_difference": 0.27027007937431335,
+        "real_std": 1.2157151699066162,
+        "generated_std": 1.0058304071426392,
+        "mean_absolute_std_difference": 0.5377364158630371,
+        "real_scaled_near_zero_fraction": 0.044086518269634604,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.17749265014699706
+    },
+    "19": {
+      "test_samples": 39,
+      "gan_v2": {
+        "real_mean": 0.037980515509843826,
+        "generated_mean": 0.030896589159965515,
+        "mean_absolute_mean_difference": 0.07654257118701935,
+        "real_std": 0.495566189289093,
+        "generated_std": 0.35588327050209045,
+        "mean_absolute_std_difference": 0.18881288170814514,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.037980515509843826,
+        "generated_mean": 0.04598311334848404,
+        "mean_absolute_mean_difference": 0.07991693168878555,
+        "real_std": 0.495566189289093,
+        "generated_std": 0.4371275305747986,
+        "mean_absolute_std_difference": 0.16421829164028168,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.1839455518581936
+    },
+    "20": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.00024970254162326455,
+        "generated_mean": -0.0011402179952710867,
+        "mean_absolute_mean_difference": 0.17625075578689575,
+        "real_std": 0.8888655304908752,
+        "generated_std": 0.7547284364700317,
+        "mean_absolute_std_difference": 0.2969416379928589,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.00024970254162326455,
+        "generated_mean": 0.026193639263510704,
+        "mean_absolute_mean_difference": 0.26366952061653137,
+        "real_std": 0.8888655304908752,
+        "generated_std": 0.9146201610565186,
+        "mean_absolute_std_difference": 0.3294399380683899,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.24317513649727004
+    },
+    "21": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.018893547356128693,
+        "generated_mean": -0.037468984723091125,
+        "mean_absolute_mean_difference": 0.14537851512432098,
+        "real_std": 0.6691938042640686,
+        "generated_std": 0.4694536030292511,
+        "mean_absolute_std_difference": 0.21706709265708923,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.018893547356128693,
+        "generated_mean": -0.05655790492892265,
+        "mean_absolute_mean_difference": 0.17159569263458252,
+        "real_std": 0.6691938042640686,
+        "generated_std": 0.6416332125663757,
+        "mean_absolute_std_difference": 0.2309294492006302,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.16531289374212516
+    },
+    "22": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.019632695242762566,
+        "generated_mean": 0.010851441882550716,
+        "mean_absolute_mean_difference": 0.19870735704898834,
+        "real_std": 0.7518028020858765,
+        "generated_std": 0.561289370059967,
+        "mean_absolute_std_difference": 0.2424159049987793,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.019632695242762566,
+        "generated_mean": 0.03582798317074776,
+        "mean_absolute_mean_difference": 0.2378697246313095,
+        "real_std": 0.7518028020858765,
+        "generated_std": 1.0827990770339966,
+        "mean_absolute_std_difference": 0.21690325438976288,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.19988240235195295
+    },
+    "23": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.02218100242316723,
+        "generated_mean": 0.029121264815330505,
+        "mean_absolute_mean_difference": 0.2957911789417267,
+        "real_std": 1.7659906148910522,
+        "generated_std": 0.8479806780815125,
+        "mean_absolute_std_difference": 0.5619844794273376,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.02218100242316723,
+        "generated_mean": 0.0033160087186843157,
+        "mean_absolute_mean_difference": 0.48709940910339355,
+        "real_std": 1.7659906148910522,
+        "generated_std": 1.490916132926941,
+        "mean_absolute_std_difference": 0.6695116758346558,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.04402771944561109,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.2175262494750105
+    },
+    "24": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.07263895869255066,
+        "generated_mean": 0.040582288056612015,
+        "mean_absolute_mean_difference": 0.15145903825759888,
+        "real_std": 0.9731033444404602,
+        "generated_std": 0.4506010413169861,
+        "mean_absolute_std_difference": 0.353908509016037,
+        "real_scaled_near_zero_fraction": 0.044094918101637966,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.07263895869255066,
+        "generated_mean": 0.058148570358753204,
+        "mean_absolute_mean_difference": 0.17162606120109558,
+        "real_std": 0.9731033444404602,
+        "generated_std": 0.8599856495857239,
+        "mean_absolute_std_difference": 0.3019026517868042,
+        "real_scaled_near_zero_fraction": 0.044094918101637966,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.1754766904661907
+    },
+    "25": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.02276531234383583,
+        "generated_mean": -0.020860347896814346,
+        "mean_absolute_mean_difference": 0.300726056098938,
+        "real_std": 0.820978581905365,
+        "generated_std": 0.3800429701805115,
+        "mean_absolute_std_difference": 0.23059989511966705,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.02276531234383583,
+        "generated_mean": -0.026132434606552124,
+        "mean_absolute_mean_difference": 0.2937588393688202,
+        "real_std": 0.820978581905365,
+        "generated_std": 0.44033223390579224,
+        "mean_absolute_std_difference": 0.22065286338329315,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.21246535069298614
+    },
+    "26": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.0006336874212138355,
+        "generated_mean": 0.012476992793381214,
+        "mean_absolute_mean_difference": 0.27468496561050415,
+        "real_std": 1.159638524055481,
+        "generated_std": 0.7299620509147644,
+        "mean_absolute_std_difference": 0.5195128917694092,
+        "real_scaled_near_zero_fraction": 0.044094918101637966,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.0006336874212138355,
+        "generated_mean": -0.020152535289525986,
+        "mean_absolute_mean_difference": 0.36203092336654663,
+        "real_std": 1.159638524055481,
+        "generated_std": 0.9356579780578613,
+        "mean_absolute_std_difference": 0.550290048122406,
+        "real_scaled_near_zero_fraction": 0.044094918101637966,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.21196136077278455
+    },
+    "27": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.020558008924126625,
+        "generated_mean": -0.031181447207927704,
+        "mean_absolute_mean_difference": 0.1717119812965393,
+        "real_std": 0.4572591781616211,
+        "generated_std": 0.4563513398170471,
+        "mean_absolute_std_difference": 0.1824418306350708,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.020558008924126625,
+        "generated_mean": -0.0008728283573873341,
+        "mean_absolute_mean_difference": 0.20225515961647034,
+        "real_std": 0.4572591781616211,
+        "generated_std": 0.7472507357597351,
+        "mean_absolute_std_difference": 0.10103153437376022,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.21909281814363712
+    },
+    "28": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.011287346482276917,
+        "generated_mean": -0.0040149749256670475,
+        "mean_absolute_mean_difference": 0.16260211169719696,
+        "real_std": 0.7348102927207947,
+        "generated_std": 0.7353304624557495,
+        "mean_absolute_std_difference": 0.12620340287685394,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 4.199916001679966e-06,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.011287346482276917,
+        "generated_mean": -0.0078079598024487495,
+        "mean_absolute_mean_difference": 0.15375307202339172,
+        "real_std": 0.7348102927207947,
+        "generated_std": 0.7568970322608948,
+        "mean_absolute_std_difference": 0.09329624474048615,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.2427467450650987
+    },
+    "29": {
+      "test_samples": 98,
+      "gan_v2": {
+        "real_mean": 0.047160759568214417,
+        "generated_mean": 0.03831952065229416,
+        "mean_absolute_mean_difference": 0.07575596868991852,
+        "real_std": 0.4444926679134369,
+        "generated_std": 0.3977178633213043,
+        "mean_absolute_std_difference": 0.10554231703281403,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.047160759568214417,
+        "generated_mean": 0.0522402748465538,
+        "mean_absolute_mean_difference": 0.07354165613651276,
+        "real_std": 0.4444926679134369,
+        "generated_std": 0.46602216362953186,
+        "mean_absolute_std_difference": 0.08367881178855896,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.1788178522143843
+    },
+    "30": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.008944905363023281,
+        "generated_mean": 0.013881854712963104,
+        "mean_absolute_mean_difference": 0.25547003746032715,
+        "real_std": 1.151363492012024,
+        "generated_std": 1.2708988189697266,
+        "mean_absolute_std_difference": 0.2869436740875244,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.008944905363023281,
+        "generated_mean": 0.04545541852712631,
+        "mean_absolute_mean_difference": 0.4709365963935852,
+        "real_std": 1.151363492012024,
+        "generated_std": 1.0017082691192627,
+        "mean_absolute_std_difference": 0.42031025886535645,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.19267114657706846
+    },
+    "31": {
+      "test_samples": 14,
+      "gan_v2": {
+        "real_mean": -0.01014295406639576,
+        "generated_mean": -0.021403970196843147,
+        "mean_absolute_mean_difference": 0.34814417362213135,
+        "real_std": 1.0292376279830933,
+        "generated_std": 0.3754654824733734,
+        "mean_absolute_std_difference": 0.34185871481895447,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.01014295406639576,
+        "generated_mean": -0.01650169864296913,
+        "mean_absolute_mean_difference": 0.34740129113197327,
+        "real_std": 1.0292376279830933,
+        "generated_std": 0.505649209022522,
+        "mean_absolute_std_difference": 0.32421159744262695,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.18056638867222655
+    },
+    "32": {
+      "test_samples": 42,
+      "gan_v2": {
+        "real_mean": -0.023163769394159317,
+        "generated_mean": -0.060838982462882996,
+        "mean_absolute_mean_difference": 0.22732573747634888,
+        "real_std": 0.8578178882598877,
+        "generated_std": 0.5896033644676208,
+        "mean_absolute_std_difference": 0.3058682680130005,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.023163769394159317,
+        "generated_mean": -0.056027669459581375,
+        "mean_absolute_mean_difference": 0.22301343083381653,
+        "real_std": 0.8578178882598877,
+        "generated_std": 0.7075536847114563,
+        "mean_absolute_std_difference": 0.2723722755908966,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.11712765744685107
+    },
+    "33": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.028372352942824364,
+        "generated_mean": 0.008815836161375046,
+        "mean_absolute_mean_difference": 0.19749018549919128,
+        "real_std": 1.2544667720794678,
+        "generated_std": 0.5264051556587219,
+        "mean_absolute_std_difference": 0.3395934998989105,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.028372352942824364,
+        "generated_mean": -0.0008276397711597383,
+        "mean_absolute_mean_difference": 0.20323610305786133,
+        "real_std": 1.2544667720794678,
+        "generated_std": 0.6441132426261902,
+        "mean_absolute_std_difference": 0.31810852885246277,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.15865182696346072
+    },
+    "34": {
+      "test_samples": 61,
+      "gan_v2": {
+        "real_mean": 0.01130949892103672,
+        "generated_mean": 0.002331046387553215,
+        "mean_absolute_mean_difference": 0.2718539834022522,
+        "real_std": 1.827674150466919,
+        "generated_std": 1.120780348777771,
+        "mean_absolute_std_difference": 0.4288516938686371,
+        "real_scaled_near_zero_fraction": 0.04409223290944017,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.01130949892103672,
+        "generated_mean": -0.029922494664788246,
+        "mean_absolute_mean_difference": 0.4590994119644165,
+        "real_std": 1.827674150466919,
+        "generated_std": 1.4262672662734985,
+        "mean_absolute_std_difference": 0.6021313071250916,
+        "real_scaled_near_zero_fraction": 0.04409223290944017,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.27136276946592214
+    },
+    "35": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 125.40196228027344,
+        "generated_mean": -0.03659391030669212,
+        "mean_absolute_mean_difference": 125.72824096679688,
+        "real_std": 61161.19140625,
+        "generated_std": 0.7411167025566101,
+        "mean_absolute_std_difference": 1248.214111328125,
+        "real_scaled_near_zero_fraction": 0.044094918101637966,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 125.40196228027344,
+        "generated_mean": 0.0648360326886177,
+        "mean_absolute_mean_difference": 125.70487976074219,
+        "real_std": 61161.19140625,
+        "generated_std": 0.6979703307151794,
+        "mean_absolute_std_difference": 1248.3182373046875,
+        "real_scaled_near_zero_fraction": 0.044094918101637966,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.1729105417891642
+    },
+    "36": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.019139988347887993,
+        "generated_mean": -0.000984343234449625,
+        "mean_absolute_mean_difference": 0.22099809348583221,
+        "real_std": 0.5749650001525879,
+        "generated_std": 0.526443362236023,
+        "mean_absolute_std_difference": 0.2672041356563568,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.019139988347887993,
+        "generated_mean": -0.11957473307847977,
+        "mean_absolute_mean_difference": 0.22298811376094818,
+        "real_std": 0.5749650001525879,
+        "generated_std": 0.9161204099655151,
+        "mean_absolute_std_difference": 0.20011374354362488,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.17915581688366233
+    },
+    "37": {
+      "test_samples": 56,
+      "gan_v2": {
+        "real_mean": -0.05705554410815239,
+        "generated_mean": -0.01921718753874302,
+        "mean_absolute_mean_difference": 0.517983615398407,
+        "real_std": 1.7249586582183838,
+        "generated_std": 0.7058000564575195,
+        "mean_absolute_std_difference": 0.567243754863739,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.05705554410815239,
+        "generated_mean": -0.048495449125766754,
+        "mean_absolute_mean_difference": 0.5547734498977661,
+        "real_std": 1.7249586582183838,
+        "generated_std": 1.1589584350585938,
+        "mean_absolute_std_difference": 0.5023400187492371,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.19208615827683445
+    },
+    "38": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.006262703333050013,
+        "generated_mean": -0.008310018107295036,
+        "mean_absolute_mean_difference": 0.23640020191669464,
+        "real_std": 1.5458487272262573,
+        "generated_std": 0.9528324604034424,
+        "mean_absolute_std_difference": 0.6119672060012817,
+        "real_scaled_near_zero_fraction": 0.044086518269634604,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.006262703333050013,
+        "generated_mean": -0.006145852152258158,
+        "mean_absolute_mean_difference": 0.29986894130706787,
+        "real_std": 1.5458487272262573,
+        "generated_std": 0.9277968406677246,
+        "mean_absolute_std_difference": 0.8721251487731934,
+        "real_scaled_near_zero_fraction": 0.044086518269634604,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.18237295254094918
+    },
+    "39": {
+      "test_samples": 35,
+      "gan_v2": {
+        "real_mean": 0.015443281270563602,
+        "generated_mean": -0.01977633312344551,
+        "mean_absolute_mean_difference": 0.28983405232429504,
+        "real_std": 1.8261289596557617,
+        "generated_std": 0.9011709094047546,
+        "mean_absolute_std_difference": 0.5259633660316467,
+        "real_scaled_near_zero_fraction": 0.044087118257634846,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.015443281270563602,
+        "generated_mean": 0.018196292221546173,
+        "mean_absolute_mean_difference": 0.2768862247467041,
+        "real_std": 1.8261289596557617,
+        "generated_std": 0.6809805035591125,
+        "mean_absolute_std_difference": 0.5738863348960876,
+        "real_scaled_near_zero_fraction": 0.044087118257634846,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.1743445131097378
+    },
+    "40": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 125.40011596679688,
+        "generated_mean": -0.0002201705501647666,
+        "mean_absolute_mean_difference": 125.6365737915039,
+        "real_std": 61161.19140625,
+        "generated_std": 0.8752561807632446,
+        "mean_absolute_std_difference": 1247.991943359375,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 125.40011596679688,
+        "generated_mean": 0.01981472037732601,
+        "mean_absolute_mean_difference": 125.7789535522461,
+        "real_std": 61161.19140625,
+        "generated_std": 1.3859128952026367,
+        "mean_absolute_std_difference": 1248.0550537109375,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.22709365812683746
+    },
+    "41": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.03053881600499153,
+        "generated_mean": 0.00769135681912303,
+        "mean_absolute_mean_difference": 0.2786143720149994,
+        "real_std": 1.3073227405548096,
+        "generated_std": 0.7516219615936279,
+        "mean_absolute_std_difference": 0.4214046895503998,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.03053881600499153,
+        "generated_mean": -0.012261931784451008,
+        "mean_absolute_mean_difference": 0.26808181405067444,
+        "real_std": 1.3073227405548096,
+        "generated_std": 1.0820956230163574,
+        "mean_absolute_std_difference": 0.33972322940826416,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.1923057538849223
+    },
+    "42": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.03937361761927605,
+        "generated_mean": -0.051738910377025604,
+        "mean_absolute_mean_difference": 0.1294236034154892,
+        "real_std": 0.6824853420257568,
+        "generated_std": 0.44886621832847595,
+        "mean_absolute_std_difference": 0.2327527552843094,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.03937361761927605,
+        "generated_mean": -0.0878327414393425,
+        "mean_absolute_mean_difference": 0.12141256034374237,
+        "real_std": 0.6824853420257568,
+        "generated_std": 0.49684938788414,
+        "mean_absolute_std_difference": 0.2245079129934311,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.16239815203695926
+    },
+    "43": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.01399537269026041,
+        "generated_mean": 0.010440788231790066,
+        "mean_absolute_mean_difference": 0.2617553472518921,
+        "real_std": 1.4507921934127808,
+        "generated_std": 0.8056867122650146,
+        "mean_absolute_std_difference": 0.6043904423713684,
+        "real_scaled_near_zero_fraction": 0.044090718185636285,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.01399537269026041,
+        "generated_mean": 0.003758514765650034,
+        "mean_absolute_mean_difference": 0.3213890492916107,
+        "real_std": 1.4507921934127808,
+        "generated_std": 0.6079365611076355,
+        "mean_absolute_std_difference": 0.7951803803443909,
+        "real_scaled_near_zero_fraction": 0.044090718185636285,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.166417471650567
+    },
+    "44": {
+      "test_samples": 12,
+      "gan_v2": {
+        "real_mean": 0.03693554177880287,
+        "generated_mean": 0.043584998697042465,
+        "mean_absolute_mean_difference": 0.079531729221344,
+        "real_std": 0.46082091331481934,
+        "generated_std": 0.4201505780220032,
+        "mean_absolute_std_difference": 0.0882776528596878,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.03693554177880287,
+        "generated_mean": 0.0397537499666214,
+        "mean_absolute_mean_difference": 0.07197296619415283,
+        "real_std": 0.46082091331481934,
+        "generated_std": 0.46999815106391907,
+        "mean_absolute_std_difference": 0.060817137360572815,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.17174156516869662
+    },
+    "45": {
+      "test_samples": 60,
+      "gan_v2": {
+        "real_mean": -0.03865638002753258,
+        "generated_mean": 0.007923002354800701,
+        "mean_absolute_mean_difference": 0.2752268314361572,
+        "real_std": 0.7048898935317993,
+        "generated_std": 0.5878228545188904,
+        "mean_absolute_std_difference": 0.21297863125801086,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.03865638002753258,
+        "generated_mean": 0.05276234820485115,
+        "mean_absolute_mean_difference": 0.38300585746765137,
+        "real_std": 0.7048898935317993,
+        "generated_std": 0.7114461660385132,
+        "mean_absolute_std_difference": 0.17211446166038513,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.21028279434411312
+    },
+    "46": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.019847305491566658,
+        "generated_mean": -0.016484007239341736,
+        "mean_absolute_mean_difference": 0.13277365267276764,
+        "real_std": 0.48804736137390137,
+        "generated_std": 0.46485188603401184,
+        "mean_absolute_std_difference": 0.16269010305404663,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.019847305491566658,
+        "generated_mean": -0.019521258771419525,
+        "mean_absolute_mean_difference": 0.1080964133143425,
+        "real_std": 0.48804736137390137,
+        "generated_std": 0.5378156900405884,
+        "mean_absolute_std_difference": 0.0980929285287857,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.19214195716085677
+    },
+    "47": {
+      "test_samples": 34,
+      "gan_v2": {
+        "real_mean": 0.02281433343887329,
+        "generated_mean": 0.015201526693999767,
+        "mean_absolute_mean_difference": 0.18653728067874908,
+        "real_std": 0.931071400642395,
+        "generated_std": 0.35032156109809875,
+        "mean_absolute_std_difference": 0.499112993478775,
+        "real_scaled_near_zero_fraction": 0.04408676532351706,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.02281433343887329,
+        "generated_mean": 0.022828318178653717,
+        "mean_absolute_mean_difference": 0.18700891733169556,
+        "real_std": 0.931071400642395,
+        "generated_std": 0.6923394203186035,
+        "mean_absolute_std_difference": 0.5070368051528931,
+        "real_scaled_near_zero_fraction": 0.04408676532351706,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.18058403537811596
+    },
+    "48": {
+      "test_samples": 68,
+      "gan_v2": {
+        "real_mean": 0.021021969616413116,
+        "generated_mean": 0.022168440744280815,
+        "mean_absolute_mean_difference": 0.23789942264556885,
+        "real_std": 1.4233570098876953,
+        "generated_std": 0.9056392908096313,
+        "mean_absolute_std_difference": 0.5464133024215698,
+        "real_scaled_near_zero_fraction": 0.04409294167057835,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.021021969616413116,
+        "generated_mean": -0.12010405957698822,
+        "mean_absolute_mean_difference": 0.5872918367385864,
+        "real_std": 1.4233570098876953,
+        "generated_std": 1.3679466247558594,
+        "mean_absolute_std_difference": 0.8449610471725464,
+        "real_scaled_near_zero_fraction": 0.04409294167057835,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.166996071843269
+    },
+    "49": {
+      "test_samples": 64,
+      "gan_v2": {
+        "real_mean": 0.013049885630607605,
+        "generated_mean": 0.012446872889995575,
+        "mean_absolute_mean_difference": 0.2598321735858917,
+        "real_std": 1.1839044094085693,
+        "generated_std": 0.7349621653556824,
+        "mean_absolute_std_difference": 0.4497511088848114,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.013049885630607605,
+        "generated_mean": 0.02475876547396183,
+        "mean_absolute_mean_difference": 0.2590799629688263,
+        "real_std": 1.1839044094085693,
+        "generated_std": 0.8590768575668335,
+        "mean_absolute_std_difference": 0.3594936728477478,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.24427761444771104
+    },
+    "50": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.06726711243391037,
+        "generated_mean": -0.07923509180545807,
+        "mean_absolute_mean_difference": 0.2075420618057251,
+        "real_std": 0.7539327144622803,
+        "generated_std": 0.6880162358283997,
+        "mean_absolute_std_difference": 0.2912561297416687,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.06726711243391037,
+        "generated_mean": -0.06652037799358368,
+        "mean_absolute_mean_difference": 0.12217170745134354,
+        "real_std": 0.7539327144622803,
+        "generated_std": 0.812561571598053,
+        "mean_absolute_std_difference": 0.1325957328081131,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.12627467450650987
+    },
+    "51": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.054736606776714325,
+        "generated_mean": -0.017833953723311424,
+        "mean_absolute_mean_difference": 0.19948729872703552,
+        "real_std": 0.637401819229126,
+        "generated_std": 0.5821776986122131,
+        "mean_absolute_std_difference": 0.28548893332481384,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.054736606776714325,
+        "generated_mean": 0.023105563595891,
+        "mean_absolute_mean_difference": 0.24768725037574768,
+        "real_std": 0.637401819229126,
+        "generated_std": 0.8625013828277588,
+        "mean_absolute_std_difference": 0.2364353984594345,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.21425031499370012
+    },
+    "52": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.02371257357299328,
+        "generated_mean": 0.03456936776638031,
+        "mean_absolute_mean_difference": 0.29891446232795715,
+        "real_std": 1.131082534790039,
+        "generated_std": 0.9173714518547058,
+        "mean_absolute_std_difference": 0.4731942117214203,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.02371257357299328,
+        "generated_mean": 0.039954978972673416,
+        "mean_absolute_mean_difference": 0.380561500787735,
+        "real_std": 1.131082534790039,
+        "generated_std": 1.2044692039489746,
+        "mean_absolute_std_difference": 0.5867149829864502,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.162204955900882
+    },
+    "53": {
+      "test_samples": 8,
+      "gan_v2": {
+        "real_mean": 0.012144423089921474,
+        "generated_mean": -0.008067107759416103,
+        "mean_absolute_mean_difference": 0.262229859828949,
+        "real_std": 0.8416608572006226,
+        "generated_std": 0.8296289443969727,
+        "mean_absolute_std_difference": 0.1899365931749344,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.012144423089921474,
+        "generated_mean": -0.04754600301384926,
+        "mean_absolute_mean_difference": 0.4078516662120819,
+        "real_std": 0.8416608572006226,
+        "generated_std": 0.8368811011314392,
+        "mean_absolute_std_difference": 0.2843688726425171,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.3151511969760605
+    },
+    "54": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": -0.046355802565813065,
+        "generated_mean": -0.0464106909930706,
+        "mean_absolute_mean_difference": 0.12816938757896423,
+        "real_std": 0.5778583884239197,
+        "generated_std": 0.61982262134552,
+        "mean_absolute_std_difference": 0.11688660830259323,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": -0.046355802565813065,
+        "generated_mean": -0.014185153879225254,
+        "mean_absolute_mean_difference": 0.1299692988395691,
+        "real_std": 0.5778583884239197,
+        "generated_std": 0.7801931500434875,
+        "mean_absolute_std_difference": 0.06973577290773392,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.16925241495170096
+    },
+    "55": {
+      "test_samples": 88,
+      "gan_v2": {
+        "real_mean": 0.21730643510818481,
+        "generated_mean": 0.04647441953420639,
+        "mean_absolute_mean_difference": 0.39119499921798706,
+        "real_std": 87.02864074707031,
+        "generated_std": 0.8473369479179382,
+        "mean_absolute_std_difference": 2.4101321697235107,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.21730643510818481,
+        "generated_mean": 0.07104754447937012,
+        "mean_absolute_mean_difference": 0.4824395477771759,
+        "real_std": 87.02864074707031,
+        "generated_std": 0.6364348530769348,
+        "mean_absolute_std_difference": 2.561497211456299,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.171690657095949
+    },
+    "56": {
+      "test_samples": 100,
+      "gan_v2": {
+        "real_mean": 0.0011671838583424687,
+        "generated_mean": 0.023687563836574554,
+        "mean_absolute_mean_difference": 0.289486289024353,
+        "real_std": 1.417009711265564,
+        "generated_std": 0.851708173751831,
+        "mean_absolute_std_difference": 0.5746608376502991,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.0,
+        "generated_finite": true
+      },
+      "gan_v3": {
+        "real_mean": 0.0011671838583424687,
+        "generated_mean": 0.0835791826248169,
+        "mean_absolute_mean_difference": 0.4266042113304138,
+        "real_std": 1.417009711265564,
+        "generated_std": 1.1039658784866333,
+        "mean_absolute_std_difference": 0.7372161746025085,
+        "real_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_scaled_near_zero_fraction": 0.044099118017639646,
+        "generated_finite": true
+      },
+      "gan_v3_presence_rate": 0.1769592608147837
+    }
+  },
+  "limitations": [
+    "Distribution metrics are not malware classification accuracy.",
+    "GAN v2 and GAN v3 use different generation architectures.",
+    "Generated samples are compared with held-out real samples.",
+    "A downstream classifier evaluation is still required."
+  ]
+}

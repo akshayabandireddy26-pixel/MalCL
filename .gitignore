@@ -1,0 +1,57 @@
+# Python environments and cache
+.venv/
+.conda-env/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Frontend dependencies and build
+frontend/node_modules/
+frontend/dist/
+
+# Raw, processed and runtime data
+data/raw/
+data/processed/
+data/history/
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep metadata mapping
+data/metadata/*
+!data/metadata/family_mapping.json
+
+# Ignore all model checkpoints by default
+models/checkpoints/*
+
+# Keep required CNN models and scalers
+!models/checkpoints/cnn_best.pth
+!models/checkpoints/binary_cnn_best.pth
+!models/checkpoints/scaler.pkl
+!models/checkpoints/binary_scaler.pkl
+
+# Keep performance evaluation files
+!models/checkpoints/cnn_predictions.npy
+!models/checkpoints/binary_predictions.npy
+!models/checkpoints/cnn_confusion_matrix.npy
+!models/checkpoints/binary_confusion_matrix.npy
+!models/checkpoints/binary_metrics.json
+
+# Exclude all GAN checkpoints from GitHub
+models/checkpoints/gan/
+models/checkpoints/gan_v2/
+models/checkpoints/gan_v3/
+models/checkpoints/gan_v31/
+
+# Generated exports and temporary backups
+*.bak
+*.tmp
+gan_v2_xtrat_500.csv
+malcl_test_export.csv
+malcl_test_generated.csv

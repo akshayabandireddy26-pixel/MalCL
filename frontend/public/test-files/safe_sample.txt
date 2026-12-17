@@ -1,0 +1,4 @@
+MalCL Safe Test Sample
+
+This is a harmless text file created for testing the Malware Scanner.
+It contains no executable code or malicious content.

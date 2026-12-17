@@ -1,0 +1,46 @@
+import { useState } from 'react'
+import { Navigate, Route, Routes } from 'react-router-dom'
+import Sidebar from './components/Sidebar'
+import Topbar from './components/Topbar'
+import Dashboard from './pages/Dashboard'
+import ModulePage from './pages/ModulePage'
+import ModelPerformance from './pages/ModelPerformance'
+import GenerativeReplay from './pages/GenerativeReplay'
+import ContinualLearning from './pages/ContinualLearning'
+import Login from './pages/Login'
+import MalwareScanner from './pages/MalwareScanner'
+import PredictionHistory from './pages/PredictionHistory'
+
+function Workspace() {
+  return (
+    <div className="app-shell">
+      <Sidebar/>
+      <main className="main-area">
+        <Topbar/>
+        <Routes>
+          <Route path="/" element={<Dashboard/>}/>
+          <Route path="/scanner" element={<MalwareScanner/>}/>
+          <Route path="/binary" element={<ModulePage/>}/>
+          <Route path="/families" element={<ModulePage/>}/>
+          <Route path="/datasets" element={<ModulePage/>}/>
+          <Route path="/gan" element={<ModulePage/>}/>
+          <Route path="/replay" element={<GenerativeReplay/>}/>
+          <Route path="/continual" element={<ContinualLearning/>}/>
+          <Route path="/performance" element={<ModelPerformance/>}/>
+          <Route path="/history" element={<PredictionHistory/>}/>
+          <Route path="*" element={<Navigate to="/" replace/>}/>
+        </Routes>
+      </main>
+    </div>
+  )
+}
+
+export default function App() {
+  const [authenticated, setAuthenticated] = useState(false)
+  if (!authenticated) {
+    return <Login onLogin={(username, password) => {
+      if (username.trim() && password.trim()) setAuthenticated(true)
+    }}/>
+  }
+  return <Workspace/>
+}

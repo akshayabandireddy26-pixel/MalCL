@@ -1,0 +1,192 @@
+[
+  {
+    "epoch": 1,
+    "train": {
+      "critic_loss": -8.52472011136337,
+      "generator_loss": -1.0333073716768078,
+      "gradient_penalty": 0.17219037594614733,
+      "feature_matching_loss": 2.5902586641727985,
+      "presence_loss": 0.6529220112612549
+    },
+    "validation": {
+      "presence_loss": 0.6346586853265762,
+      "presence_precision": 0.6035747637938953,
+      "presence_recall": 0.4983913029529445,
+      "presence_f1": 0.5459631145354736,
+      "feature_mean_mae": 0.053182270377874374,
+      "feature_std_mae": 0.41016343235969543,
+      "validation_samples": 2560
+    }
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "critic_loss": -8.854394515131562,
+      "generator_loss": 1.7633094045477853,
+      "gradient_penalty": 0.15170691957775975,
+      "feature_matching_loss": 2.7919592504769986,
+      "presence_loss": 0.6030360160579145
+    },
+    "validation": {
+      "presence_loss": 0.6068586379289627,
+      "presence_precision": 0.722285892986917,
+      "presence_recall": 0.4657613353560445,
+      "presence_f1": 0.5663290717754278,
+      "feature_mean_mae": 0.04439331218600273,
+      "feature_std_mae": 0.4149509072303772,
+      "validation_samples": 2560
+    }
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "critic_loss": -8.766522999884376,
+      "generator_loss": 3.009175512320559,
+      "gradient_penalty": 0.15468766506708845,
+      "feature_matching_loss": 2.944392750968396,
+      "presence_loss": 0.6014612986168392
+    },
+    "validation": {
+      "presence_loss": 0.6230658069252968,
+      "presence_precision": 0.72733429777366,
+      "presence_recall": 0.4614313737172818,
+      "presence_f1": 0.564644273000361,
+      "feature_mean_mae": 0.04884606599807739,
+      "feature_std_mae": 0.42309585213661194,
+      "validation_samples": 2560
+    }
+  },
+  {
+    "epoch": 4,
+    "train": {
+      "critic_loss": -9.153747308757943,
+      "generator_loss": 4.326100275885891,
+      "gradient_penalty": 0.1686980793593635,
+      "feature_matching_loss": 3.3956391767716743,
+      "presence_loss": 0.6148032289155771
+    },
+    "validation": {
+      "presence_loss": 0.6177601724863052,
+      "presence_precision": 0.713647218049375,
+      "presence_recall": 0.46158491033003496,
+      "presence_f1": 0.5605850609357301,
+      "feature_mean_mae": 0.052976302802562714,
+      "feature_std_mae": 0.4220742881298065,
+      "validation_samples": 2560
+    }
+  },
+  {
+    "epoch": 5,
+    "train": {
+      "critic_loss": -10.032933444708165,
+      "generator_loss": 6.57101668337701,
+      "gradient_penalty": 0.19607248793185597,
+      "feature_matching_loss": 3.9707653587972613,
+      "presence_loss": 0.619733447424123
+    },
+    "validation": {
+      "presence_loss": 0.6226688206195832,
+      "presence_precision": 0.691032542411393,
+      "presence_recall": 0.47391481697060805,
+      "presence_f1": 0.5622409600230546,
+      "feature_mean_mae": 0.05982818081974983,
+      "feature_std_mae": 0.44018861651420593,
+      "validation_samples": 2560
+    }
+  },
+  {
+    "epoch": 6,
+    "train": {
+      "critic_loss": -11.206905530204235,
+      "generator_loss": 8.384523618053382,
+      "gradient_penalty": 0.2357556464806409,
+      "feature_matching_loss": 4.199853542824866,
+      "presence_loss": 0.6122704533623977
+    },
+    "validation": {
+      "presence_loss": 0.6285150870680809,
+      "presence_precision": 0.7190926887611264,
+      "presence_recall": 0.45328935005889387,
+      "presence_f1": 0.5560594528532745,
+      "feature_mean_mae": 0.057741448283195496,
+      "feature_std_mae": 0.42393943667411804,
+      "validation_samples": 2560
+    }
+  },
+  {
+    "epoch": 7,
+    "train": {
+      "critic_loss": -11.656729782802957,
+      "generator_loss": 10.018681855940484,
+      "gradient_penalty": 0.2543873668556482,
+      "feature_matching_loss": 4.250534421625272,
+      "presence_loss": 0.6183749892342258
+    },
+    "validation": {
+      "presence_loss": 0.6218823462724685,
+      "presence_precision": 0.7307598831993652,
+      "presence_recall": 0.4685421813198649,
+      "presence_f1": 0.570985141816689,
+      "feature_mean_mae": 0.05558976158499718,
+      "feature_std_mae": 0.4156210124492645,
+      "validation_samples": 2560
+    }
+  },
+  {
+    "epoch": 8,
+    "train": {
+      "critic_loss": -12.327849889137376,
+      "generator_loss": 13.16554347024837,
+      "gradient_penalty": 0.2800304633211082,
+      "feature_matching_loss": 4.60539929128029,
+      "presence_loss": 0.6157928193958713
+    },
+    "validation": {
+      "presence_loss": 0.6278210148215294,
+      "presence_precision": 0.7272380343169502,
+      "presence_recall": 0.45853136500923514,
+      "presence_f1": 0.562438951032931,
+      "feature_mean_mae": 0.04780268296599388,
+      "feature_std_mae": 0.4154945909976959,
+      "validation_samples": 2560
+    }
+  },
+  {
+    "epoch": 9,
+    "train": {
+      "critic_loss": -12.51704248105976,
+      "generator_loss": 15.098959229697645,
+      "gradient_penalty": 0.2954340530533186,
+      "feature_matching_loss": 4.7730574107505905,
+      "presence_loss": 0.6290982963333667
+    },
+    "validation": {
+      "presence_loss": 0.6473805636167527,
+      "presence_precision": 0.7602769757034006,
+      "presence_recall": 0.44107173138884176,
+      "presence_f1": 0.5582670211053439,
+      "feature_mean_mae": 0.04971957951784134,
+      "feature_std_mae": 0.4131265878677368,
+      "validation_samples": 2560
+    }
+  },
+  {
+    "epoch": 10,
+    "train": {
+      "critic_loss": -12.900417146548419,
+      "generator_loss": 16.93804323975469,
+      "gradient_penalty": 0.3092857260939101,
+      "feature_matching_loss": 4.880398753327383,
+      "presence_loss": 0.6467291310639448
+    },
+    "validation": {
+      "presence_loss": 0.6674856022000313,
+      "presence_precision": 0.7464027132078348,
+      "presence_recall": 0.4488562668145507,
+      "presence_f1": 0.5605940486378038,
+      "feature_mean_mae": 0.054388053715229034,
+      "feature_std_mae": 0.4319128096103668,
+      "validation_samples": 2560
+    }
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "augmentation_ratio": 0.5,
+  "classifier": "ExtraTreesClassifier",
+  "test_set": "Original held-out real test set",
+  "results": [
+    {
+      "model": "Real_only",
+      "accuracy": 0.6426625607011726,
+      "balanced_accuracy": 0.6246738367489426,
+      "macro_f1": 0.6023348559323852,
+      "weighted_f1": 0.6086726847583995
+    },
+    {
+      "model": "Real_plus_GAN_v2",
+      "accuracy": 0.6466895653203838,
+      "balanced_accuracy": 0.629348350132312,
+      "macro_f1": 0.6040866713739371,
+      "weighted_f1": 0.6099961841489459
+    },
+    {
+      "model": "Real_plus_GAN_v3",
+      "accuracy": 0.6404121757669075,
+      "balanced_accuracy": 0.6238798245810914,
+      "macro_f1": 0.6024409644490151,
+      "weighted_f1": 0.6088891633988062
+    }
+  ]
+}

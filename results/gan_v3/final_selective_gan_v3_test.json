@@ -1,0 +1,26 @@
+{
+  "test_set": "Original held-out real test dataset",
+  "selected_families": [
+    10,
+    18,
+    56
+  ],
+  "augmentation_ratio": 0.25,
+  "synthetic_samples": 736,
+  "results": [
+    {
+      "model": "Real_only",
+      "accuracy": 0.6426625607011726,
+      "balanced_accuracy": 0.6246738367489426,
+      "macro_f1": 0.6023348559323852,
+      "weighted_f1": 0.6086726847583995
+    },
+    {
+      "model": "Real_plus_selective_GAN_v3_25pct",
+      "accuracy": 0.643373208575151,
+      "balanced_accuracy": 0.6262363958502013,
+      "macro_f1": 0.6009513340982413,
+      "weighted_f1": 0.6070591836117222
+    }
+  ]
+}

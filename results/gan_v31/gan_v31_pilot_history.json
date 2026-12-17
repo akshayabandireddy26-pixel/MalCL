@@ -1,0 +1,21 @@
+[
+  {
+    "epoch": 1,
+    "train": {
+      "critic_loss": -11.049583423137666,
+      "generator_loss": -0.55956971347332,
+      "gradient_penalty": 0.2732462139800191,
+      "feature_matching_loss": 4.062102791643701,
+      "presence_loss": 0.6716486543416977
+    },
+    "validation": {
+      "presence_loss": 0.6823926568031311,
+      "presence_precision": 0.30552307930422773,
+      "presence_recall": 0.5773443124550036,
+      "presence_f1": 0.3995889163117696,
+      "feature_mean_mae": 0.0678631067276001,
+      "feature_std_mae": 0.46489229798316956,
+      "validation_samples": 640
+    }
+  }
+]

@@ -1,0 +1,18 @@
+{
+    "test_samples": 2000,
+    "accuracy": 0.796,
+    "malicious_precision": 0.7345483359746434,
+    "malicious_recall": 0.927,
+    "macro_f1": 0.7924380290159425,
+    "confusion_matrix": [
+        [
+            665,
+            335
+        ],
+        [
+            73,
+            927
+        ]
+    ],
+    "best_validation_macro_f1": 0.8185992858223816
+}
