@@ -54,6 +54,35 @@ export default function GenerativeReplay() {
       }
 
       setResult(data)
+
+      // Classify GAN samples and save each prediction to history.
+      const historyResponse = await fetch(`${API}/api/gan/classify`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          class_id: Number(classId),
+          count: Number(count),
+          seed: Number(seed)
+        })
+      })
+
+      const historyData = await historyResponse.json()
+
+      if (!historyResponse.ok) {
+        throw new Error(
+          historyData.detail || 'Samples generated, but history saving failed.'
+        )
+      }
+
+      if (historyData.status !== 'success') {
+        throw new Error('Samples generated, but history saving was unsuccessful.')
+      }
+
+      setResult({
+        ...data,
+        history_saved: true,
+        classified_samples: historyData.classified_samples
+      })
     } catch (err) {
       setError(err.message)
     } finally {
