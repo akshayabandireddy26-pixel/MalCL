@@ -1,7 +1,7 @@
 import {
   LayoutDashboard, ScanSearch, BrainCircuit, Network,
   Database, ChartNoAxesCombined, Dna, RefreshCw,
-  Activity, History, Settings, Shield,
+  Activity, History, Settings, Shield, Info,
   ChevronLeft, ChevronRight
 } from 'lucide-react'
 import { NavLink } from 'react-router-dom'
@@ -30,6 +30,12 @@ const groups = [
     items: [
       { name: 'Model Performance', path: '/performance', icon: ChartNoAxesCombined },
       { name: 'Prediction History', path: '/history', icon: History },
+    ]
+  },
+  {
+    label: 'INFORMATION',
+    items: [
+      { name: 'About MalCL', path: '/about', icon: Info },
     ]
   }
 ]

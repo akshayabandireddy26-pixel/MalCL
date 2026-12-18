@@ -10,6 +10,7 @@ import ContinualLearning from './pages/ContinualLearning'
 import Login from './pages/Login'
 import MalwareScanner from './pages/MalwareScanner'
 import PredictionHistory from './pages/PredictionHistory'
+import About from './pages/About'
 
 function Workspace({ onLogout }) {
   const [sidebarCollapsed, setSidebarCollapsed] = useState(
@@ -41,6 +42,7 @@ function Workspace({ onLogout }) {
           <Route path="/continual" element={<ContinualLearning/>}/>
           <Route path="/performance" element={<ModelPerformance/>}/>
           <Route path="/history" element={<PredictionHistory/>}/>
+          <Route path="/about" element={<About/>}/>
           <Route path="*" element={<Navigate to="/" replace/>}/>
         </Routes>
       </main>

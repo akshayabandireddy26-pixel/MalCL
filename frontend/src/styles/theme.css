@@ -1654,3 +1654,514 @@ a{color:inherit;text-decoration:none}
     display: none;
   }
 }
+
+/* ==========================================
+   MALCL — SHARED CYBER DESIGN SYSTEM
+   Inspired by About page visual language
+========================================== */
+
+:root {
+  --malcl-bg: #07111e;
+  --malcl-panel: #0d1b2c;
+  --malcl-cyan: #31e5e2;
+  --malcl-violet: #9b7cff;
+  --malcl-muted: #91a7bd;
+  --malcl-border: #20374c;
+}
+
+/* Shared application background */
+.app-shell {
+  background:
+    radial-gradient(ellipse at 80% 5%, rgba(49,229,226,.055), transparent 35%),
+    radial-gradient(ellipse at 15% 90%, rgba(155,124,255,.055), transparent 35%),
+    var(--malcl-bg);
+}
+
+/* Main content */
+.main-area {
+  min-width: 0;
+  background: transparent;
+}
+
+.page-content {
+  position: relative;
+  color: #eaf5ff;
+}
+
+/* Shared glass panels */
+.page-content .surface,
+.page-content .module-workspace,
+.page-content .fact-card,
+.page-content .module-card {
+  background: linear-gradient(
+    145deg,
+    rgba(16,34,56,.96),
+    rgba(9,23,39,.96)
+  );
+  border: 1px solid var(--malcl-border);
+  border-radius: 12px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.025);
+  transition:
+    border-color .3s ease,
+    box-shadow .3s ease,
+    transform .3s ease;
+}
+
+.page-content .surface:hover,
+.page-content .module-workspace:hover,
+.page-content .fact-card:hover,
+.page-content .module-card:hover {
+  border-color: rgba(49,229,226,.48);
+  box-shadow:
+    0 12px 35px rgba(0,0,0,.2),
+    0 0 24px rgba(49,229,226,.055);
+}
+
+/* Shared page headings */
+.page-content .module-page-heading h1,
+.page-content .module-page-heading h2 {
+  color: #f2f8ff;
+  letter-spacing: -1px;
+}
+
+.page-content .module-page-heading p {
+  color: var(--malcl-muted);
+  line-height: 1.8;
+}
+
+/* Cyan and violet accent text */
+.page-content a {
+  transition: color .25s ease;
+}
+
+.page-content a:hover {
+  color: var(--malcl-cyan);
+}
+
+/* Buttons */
+.page-content button,
+.page-content .secondary-button {
+  transition:
+    transform .25s ease,
+    border-color .25s ease,
+    box-shadow .25s ease,
+    background .25s ease;
+}
+
+.page-content button:hover:not(:disabled),
+.page-content .secondary-button:hover {
+  border-color: rgba(49,229,226,.65);
+  box-shadow: 0 0 20px rgba(49,229,226,.10);
+}
+
+/* Form controls */
+.page-content input,
+.page-content select,
+.page-content textarea {
+  color: #eaf5ff;
+  border-color: #294258;
+  background-color: #0a1726;
+  transition: border-color .25s ease, box-shadow .25s ease;
+}
+
+.page-content input:focus,
+.page-content select:focus,
+.page-content textarea:focus {
+  outline: none;
+  border-color: var(--malcl-cyan);
+  box-shadow: 0 0 0 3px rgba(49,229,226,.09);
+}
+
+/* Tables */
+.page-content table {
+  border-color: var(--malcl-border);
+}
+
+.page-content th {
+  color: var(--malcl-cyan);
+  background: rgba(49,229,226,.055);
+}
+
+.page-content td {
+  color: #c5d6e6;
+  border-color: rgba(41,66,88,.65);
+}
+
+.page-content tr {
+  transition: background .2s ease;
+}
+
+.page-content tbody tr:hover {
+  background: rgba(49,229,226,.035);
+}
+
+/* Sidebar lighting */
+.sidebar {
+  background: linear-gradient(180deg, #091727, #07111e);
+  border-right: 1px solid rgba(49,229,226,.13);
+}
+
+.nav-link.active {
+  box-shadow:
+    inset 2px 0 0 var(--malcl-cyan),
+    0 0 18px rgba(49,229,226,.07);
+}
+
+/* Topbar glass effect */
+.topbar {
+  background: rgba(7,17,30,.88);
+  border-bottom: 1px solid rgba(49,229,226,.12);
+  backdrop-filter: blur(16px);
+}
+
+/* Shared animated panel highlight */
+.page-content .surface,
+.page-content .module-workspace {
+  position: relative;
+  overflow: hidden;
+}
+
+.page-content .surface::before,
+.page-content .module-workspace::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 8%;
+  width: 35%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(49,229,226,.7),
+    transparent
+  );
+  pointer-events: none;
+}
+
+/* Responsive polish */
+@media (max-width: 760px) {
+  .page-content {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .page-content .surface,
+  .page-content .module-workspace {
+    border-radius: 9px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .page-content *,
+  .page-content *::before,
+  .page-content *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+
+/* ==========================================
+   MALCL — FUTURISTIC MALWARE SCANNER
+========================================== */
+
+.page-content:has(.upload-zone) .module-workspace {
+  background:
+    radial-gradient(ellipse at 90% 0%, rgba(49,229,226,.075), transparent 38%),
+    linear-gradient(145deg, #0d1b2c, #081522);
+  border: 1px solid rgba(49,229,226,.22);
+  box-shadow: 0 12px 40px rgba(0,0,0,.2);
+  backdrop-filter: blur(14px);
+}
+
+.page-content:has(.upload-zone) .upload-zone {
+  border: 1px dashed rgba(49,229,226,.45);
+  border-radius: 14px;
+  background:
+    linear-gradient(rgba(49,229,226,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(49,229,226,.035) 1px, transparent 1px),
+    rgba(7,17,30,.75);
+  background-size: 25px 25px;
+  color: #31e5e2;
+  transition: .35s ease;
+}
+
+.page-content:has(.upload-zone) .upload-zone:hover {
+  border-color: #31e5e2;
+  background-color: rgba(49,229,226,.07);
+  box-shadow: 0 0 30px rgba(49,229,226,.10);
+  transform: translateY(-2px);
+}
+
+.page-content:has(.upload-zone) .upload-zone h3 {
+  color: #eaf5ff;
+}
+
+.page-content:has(.upload-zone) .upload-zone p {
+  color: #91a7bd;
+}
+
+.page-content:has(.upload-zone) .dataset-facts > div {
+  background: linear-gradient(145deg, #10243a, #0b1929);
+  border: 1px solid #294258;
+  border-radius: 10px;
+  padding: 17px;
+  transition: .3s ease;
+}
+
+.page-content:has(.upload-zone) .dataset-facts > div:hover {
+  border-color: #31e5e2;
+  box-shadow: 0 0 20px rgba(49,229,226,.09);
+  transform: translateY(-3px);
+}
+
+.page-content:has(.upload-zone) .dataset-facts strong {
+  color: #31e5e2;
+}
+
+.page-content:has(.upload-zone) .panel-heading h3,
+.page-content:has(.upload-zone) h3 {
+  color: #eaf5ff;
+}
+
+.page-content:has(.upload-zone) .chart-chip {
+  border-color: rgba(49,229,226,.35);
+  color: #31e5e2;
+  background: rgba(49,229,226,.07);
+}
+
+.page-content:has(.upload-zone) .inline-message {
+  border-color: rgba(255,120,139,.4);
+  background: rgba(255,90,110,.07);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-content:has(.upload-zone) .upload-zone,
+  .page-content:has(.upload-zone) .dataset-facts > div {
+    transition: none !important;
+  }
+}
+
+
+/* MALCL INTERACTIVE BOX HOVER EFFECTS */
+
+.page-content .surface,
+.page-content .module-workspace,
+.page-content .fact-card,
+.page-content .module-card,
+.page-content .cyber-module-card,
+.page-content .about-architecture,
+.page-content .about-tech,
+.page-content .inventory-grid > div {
+  position: relative;
+  transition: transform .4s ease, border-color .4s ease, box-shadow .4s ease;
+}
+
+.page-content .surface:hover,
+.page-content .module-workspace:hover,
+.page-content .fact-card:hover,
+.page-content .module-card:hover,
+.page-content .cyber-module-card:hover,
+.page-content .about-architecture:hover,
+.page-content .about-tech:hover,
+.page-content .inventory-grid > div:hover {
+  transform: translateY(-7px);
+  border-color: #31e5e2;
+  box-shadow: 0 15px 35px rgba(0,0,0,.3),
+              0 0 25px rgba(49,229,226,.16),
+              0 0 40px rgba(155,124,255,.08);
+}
+
+.page-content .surface::after,
+.page-content .module-workspace::after,
+.page-content .fact-card::after,
+.page-content .module-card::after,
+.page-content .cyber-module-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  pointer-events: none;
+  background: linear-gradient(110deg, transparent, rgba(49,229,226,.08), rgba(155,124,255,.09), transparent);
+  transform: skewX(-20deg);
+  transition: left .7s ease;
+}
+
+.page-content .surface:hover::after,
+.page-content .module-workspace:hover::after,
+.page-content .fact-card:hover::after,
+.page-content .module-card:hover::after,
+.page-content .cyber-module-card:hover::after {
+  left: 150%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-content .surface,
+  .page-content .module-workspace,
+  .page-content .fact-card,
+  .page-content .module-card {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+
+/* MALCL DASHBOARD — ADVANCED INTERACTIVE HOVER */
+
+.page-content .command-panel,
+.page-content .dataset-command,
+.page-content .inventory-grid > div,
+.page-content .cyber-module-card {
+  position: relative;
+  transition:
+    transform .4s cubic-bezier(.2,.8,.2,1),
+    border-color .4s ease,
+    box-shadow .4s ease;
+}
+
+.page-content .command-panel:hover,
+.page-content .dataset-command:hover,
+.page-content .inventory-grid > div:hover,
+.page-content .cyber-module-card:hover {
+  transform: translateY(-7px);
+  border-color: #31e5e2;
+  box-shadow:
+    0 15px 35px rgba(0,0,0,.3),
+    0 0 22px rgba(49,229,226,.18),
+    0 0 38px rgba(155,124,255,.10);
+}
+
+.page-content .command-panel,
+.page-content .dataset-command,
+.page-content .inventory-grid > div,
+.page-content .cyber-module-card {
+  background-size: 200% 200%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-content .command-panel,
+  .page-content .dataset-command,
+  .page-content .inventory-grid > div,
+  .page-content .cyber-module-card {
+    transition: none !important;
+  }
+
+  .page-content .command-panel:hover,
+  .page-content .dataset-command:hover,
+  .page-content .inventory-grid > div:hover,
+  .page-content .cyber-module-card:hover {
+    transform: none;
+  }
+}
+
+
+
+/* MALCL LOGIN — INTERACTIVE HOVER UPGRADE */
+
+.login-card {
+  position: relative;
+  transform-origin: center;
+  transition:
+    transform .45s cubic-bezier(.2,.8,.2,1),
+    border-color .4s ease,
+    box-shadow .4s ease;
+}
+
+.login-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  left: -130%;
+  width: 65%;
+  height: 100%;
+  pointer-events: none;
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(49,229,226,.10),
+    rgba(155,124,255,.14),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left .85s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-8px) scale(1.012);
+  border-color: rgba(49,229,226,.75);
+  box-shadow:
+    0 30px 100px rgba(0,0,0,.58),
+    0 0 28px rgba(49,229,226,.22),
+    0 0 55px rgba(155,124,255,.14);
+}
+
+.login-card:hover::after {
+  left: 150%;
+}
+
+.login-logo {
+  transition: box-shadow .35s ease, border-color .35s ease;
+}
+
+.login-card:hover .login-logo {
+  border-color: #55eee7;
+  box-shadow:
+    0 0 20px rgba(49,229,226,.35),
+    0 0 38px rgba(155,124,255,.20);
+}
+
+.login-card input {
+  transition:
+    transform .25s ease,
+    border-color .3s ease,
+    box-shadow .3s ease,
+    background .3s ease;
+}
+
+.login-card input:hover {
+  border-color: rgba(49,229,226,.65);
+}
+
+.login-card input:focus {
+  transform: translateY(-2px);
+}
+
+.login-button {
+  transition:
+    transform .3s ease,
+    box-shadow .3s ease,
+    filter .3s ease;
+}
+
+.login-button:hover {
+  transform: translateY(-4px) scale(1.015);
+  filter: brightness(1.12);
+  box-shadow:
+    0 8px 28px rgba(49,229,226,.28),
+    0 0 38px rgba(155,124,255,.15);
+}
+
+.login-button svg {
+  transition: transform .3s ease;
+}
+
+.login-button:hover svg {
+  transform: translateX(5px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .login-card:hover,
+  .login-card input:focus,
+  .login-button:hover,
+  .login-button:hover svg {
+    transform: none !important;
+  }
+
+  .login-card::after {
+    display: none;
+  }
+}
