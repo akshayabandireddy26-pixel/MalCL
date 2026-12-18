@@ -1416,3 +1416,241 @@ a{color:inherit;text-decoration:none}
 .replay-download{display:flex;align-items:center;gap:8px;margin-top:18px}
 .replay-error{display:flex;align-items:center;gap:9px;color:#ffb1b8}
 @media(max-width:760px){.replay-grid{grid-template-columns:1fr}.replay-status-row{align-items:flex-start;gap:10px;flex-direction:column}}
+
+/* ==========================================
+   MALCL COLLAPSIBLE SIDEBAR
+========================================== */
+
+.sidebar {
+  width: 258px;
+  transition: width 0.3s ease, padding 0.3s ease;
+  overflow-x: hidden;
+}
+
+.main-area {
+  margin-left: 258px;
+  transition: margin-left 0.3s ease;
+  min-width: 0;
+}
+
+/* Sidebar header and toggle */
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  min-height: 48px;
+  margin-bottom: 20px;
+}
+
+.sidebar-header .brand {
+  padding: 0;
+  min-width: 0;
+}
+
+.brand-text,
+.profile-text {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.sidebar-toggle {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #294459;
+  border-radius: 8px;
+  color: #60ded9;
+  background: #13263a;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.sidebar-toggle:hover {
+  background: #1b3b4b;
+  border-color: #51d7d3;
+}
+
+/* Collapsed desktop sidebar */
+
+.sidebar.collapsed {
+  width: 76px;
+  padding: 20px 10px 15px;
+}
+
+.app-shell.sidebar-collapsed .main-area {
+  margin-left: 76px;
+}
+
+.sidebar.collapsed .sidebar-header {
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sidebar.collapsed .brand {
+  justify-content: center;
+}
+
+.sidebar.collapsed .brand-text,
+.sidebar.collapsed .workspace-tag,
+.sidebar.collapsed .nav-label,
+.sidebar.collapsed .nav-link span,
+.sidebar.collapsed .system-card,
+.sidebar.collapsed .profile-text,
+.sidebar.collapsed .profile > svg {
+  display: none;
+}
+
+.sidebar.collapsed .nav-link {
+  justify-content: center;
+  padding: 0;
+}
+
+.sidebar.collapsed .profile {
+  justify-content: center;
+}
+
+.sidebar.collapsed .sidebar-bottom {
+  padding-top: 12px;
+}
+
+/* Expanded desktop sidebar */
+
+.sidebar.expanded {
+  width: 258px;
+}
+
+.app-shell.sidebar-expanded .main-area {
+  margin-left: 258px;
+}
+
+/* Smooth navigation transitions */
+
+.nav-link {
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+@media (max-width: 1100px) and (min-width: 761px) {
+  .sidebar.expanded {
+    width: 220px;
+  }
+
+  .app-shell.sidebar-expanded .main-area {
+    margin-left: 220px;
+  }
+}
+
+/* Mobile responsive sidebar */
+
+@media (max-width: 760px) {
+  .sidebar,
+  .sidebar.expanded {
+    width: 220px;
+    padding: 18px 12px 15px;
+  }
+
+  .sidebar.collapsed {
+    width: 65px;
+    padding: 18px 8px 15px;
+  }
+
+  .app-shell.sidebar-expanded .main-area {
+    margin-left: 220px;
+  }
+
+  .app-shell.sidebar-collapsed .main-area {
+    margin-left: 65px;
+  }
+
+  .sidebar.expanded .sidebar-header {
+    flex-direction: row;
+  }
+
+  .sidebar.collapsed .sidebar-header {
+    flex-direction: column;
+  }
+
+  .sidebar.expanded .brand {
+    justify-content: flex-start;
+  }
+
+  .sidebar.expanded .brand-text,
+  .sidebar.expanded .workspace-tag,
+  .sidebar.expanded .nav-label,
+  .sidebar.expanded .nav-link span,
+  .sidebar.expanded .sidebar-bottom,
+  .sidebar.expanded .system-card,
+  .sidebar.expanded .profile-text,
+  .sidebar.expanded .profile > svg {
+    display: initial;
+  }
+
+  .sidebar.expanded .workspace-tag {
+    display: flex;
+  }
+
+  .sidebar.expanded .nav-link {
+    justify-content: flex-start;
+    padding: 0 11px;
+  }
+
+  .sidebar.expanded .sidebar-bottom {
+    display: block;
+  }
+
+  .sidebar.expanded .system-card {
+    display: block;
+  }
+
+  .sidebar.expanded .profile {
+    justify-content: flex-start;
+  }
+
+  .sidebar.collapsed .brand-text,
+  .sidebar.collapsed .workspace-tag,
+  .sidebar.collapsed .nav-label,
+  .sidebar.collapsed .nav-link span,
+  .sidebar.collapsed .sidebar-bottom {
+    display: none;
+  }
+}
+
+
+/* ==========================================
+   MALCL LOGOUT BUTTON
+========================================== */
+
+.logout-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border: 1px solid #294459;
+  border-radius: 8px;
+  background: #13263a;
+  color: #70e3de;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.logout-button:hover {
+  background: #253047;
+  border-color: #59ddd8;
+  color: #ffffff;
+}
+
+@media (max-width: 460px) {
+  .logout-button {
+    padding: 8px;
+  }
+
+  .logout-button span {
+    display: none;
+  }
+}

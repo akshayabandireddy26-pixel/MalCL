@@ -11,12 +11,25 @@ import Login from './pages/Login'
 import MalwareScanner from './pages/MalwareScanner'
 import PredictionHistory from './pages/PredictionHistory'
 
-function Workspace() {
+function Workspace({ onLogout }) {
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(
+    () => window.innerWidth <= 760
+  )
+
+  const toggleSidebar = () => {
+    setSidebarCollapsed(prev => !prev)
+  }
+
   return (
-    <div className="app-shell">
-      <Sidebar/>
+    <div className={`app-shell ${sidebarCollapsed ? 'sidebar-collapsed' : 'sidebar-expanded'}`}>
+      <Sidebar
+        collapsed={sidebarCollapsed}
+        onToggle={toggleSidebar}
+      />
+
       <main className="main-area">
-        <Topbar/>
+        <Topbar onLogout={onLogout}/>
+
         <Routes>
           <Route path="/" element={<Dashboard/>}/>
           <Route path="/scanner" element={<MalwareScanner/>}/>
@@ -36,7 +49,19 @@ function Workspace() {
 }
 
 export default function App() {
-  const [authenticated,setAuthenticated] = useState(false)
-  if (!authenticated) return <Login onLogin={(username,password)=>{if(username.trim() && password.trim()) setAuthenticated(true)}}/>
-  return <Workspace/>
+  const [authenticated, setAuthenticated] = useState(false)
+
+  if (!authenticated) {
+    return (
+      <Login
+        onLogin={(username, password) => {
+          if (username.trim() && password.trim()) {
+            setAuthenticated(true)
+          }
+        }}
+      />
+    )
+  }
+
+  return <Workspace onLogout={() => setAuthenticated(false)}/>
 }
